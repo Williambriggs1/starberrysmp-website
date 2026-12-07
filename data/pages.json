@@ -23,15 +23,15 @@
       },
       {
         "title": "PvP ⚔️",
-        "html": "<ul class='clean-list'><li><strong>PvP is off by default.</strong> Use <span class='code-line'>/pvp</span> to turn it on or off for yourself.</li><li><strong>Both players have to opt in.</strong> You can only fight if you both have PvP on.</li><li><strong>Don't cheat with the toggle.</strong> Don't switch it off mid-fight to escape, and don't lure someone who has PvP off into traps or lava.</li></ul>"
+        "html": "<ul class='clean-list'><li><strong>PvP is off by default.</strong> Use <span class='code-line'>/pvp</span> to turn it on or off for yourself.</li><li><strong>Both players have to opt in.</strong> You can only fight if you both have PvP on.</li><li><strong>Don't cheat with the toggle.</strong> You can't turn PvP off for a short time after combat. Don't abuse the toggle, and don't lure someone who has PvP off into traps or lava.</li></ul>"
       },
       {
         "title": "Trading 🤝",
-        "html": "<ul class='clean-list'><li><strong>No scamming.</strong> Don't deceive someone in a trade or a deal.</li><li><strong>No real-money trading.</strong> Don't buy or sell in-game items, services, or accounts for real money, outside official StarberrySMP services.</li></ul>"
+        "html": "<ul class='clean-list'><li><strong>No scamming.</strong> Don't deceive someone in a trade or a deal.</li><li><strong>No real-money trading.</strong> Don't pay another player real money for diamonds or items, and don't sell items, services, or accounts for real money.</li></ul>"
       },
       {
         "title": "Accounts & Support ⭐",
-        "html": "<ul class='clean-list'><li><strong>Alternate accounts:</strong> One Java account and one Bedrock account. Only one may be online at a time. Don't use an alt to dodge a punishment or the rules.</li><li><strong>Account responsibility:</strong> You're responsible for what happens on your account. Don't sell or share it to get around the rules.</li><li><strong>Do not evade punishments.</strong> Don't use an alt, a VPN, or a shared account to dodge a punishment.</li><li><strong>Do not unnecessarily ping staff.</strong> Use <strong>Starling</strong> tickets.</li><li><strong>Do not abuse support systems.</strong> No ticket spam or false reports.</li></ul><div class='quote-card'>🌿 Rules can't cover every trick. Loopholes still count.</div>"
+        "html": "<ul class='clean-list'><li><strong>Alternate accounts:</strong> One Java account and one Bedrock account. Only one may be online at a time. Don't use an alt to dodge a punishment or the rules.</li><li><strong>Account responsibility:</strong> You're responsible for what happens on your account. Don't share your account.</li><li><strong>Do not evade punishments.</strong> Don't use an alt or a VPN to dodge a punishment.</li><li><strong>Do not unnecessarily ping staff.</strong> Use <strong>Starling</strong> tickets.</li><li><strong>Do not abuse support systems.</strong> No ticket spam or false reports.</li></ul><div class='quote-card'>🌿 Rules can't cover every trick. Loopholes still count.</div>"
       }
     ]
   },
@@ -59,7 +59,7 @@
       },
       {
         "title": "Is PvP on? ⚔️",
-        "html": "<p>PvP is off by default. <span class='code-line'>/pvp</span> turns it on or off for you. You can only fight if you both have it on. Don't switch it off mid-fight to escape, or lure someone who has it off into a trap or lava.</p>"
+        "html": "<p>PvP is off by default. <span class='code-line'>/pvp</span> turns it on or off for you. You can only fight if you both have it on. You can't turn it off for a short time after combat. Don't abuse the toggle, or lure someone who has it off into a trap or lava.</p>"
       },
       {
         "title": "What's the address? 🌱",
