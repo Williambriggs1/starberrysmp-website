@@ -5,9 +5,9 @@
   const hidden = "The forest hides secrets...";
   const metaByPage = {
     welcome: { title: baseTitle, description: baseDescription },
-    rules: { title: "StarberrySMP Server Rules", description: "Short community rules for StarberrySMP. Be kind, stay PG-13, don't grief, and play fair." },
+    rules: { title: "StarberrySMP Server Rules", description: "Short community rules for StarberrySMP. Be kind, stay PG-13, don't grief, and play fair. PvP is off unless both players turn it on." },
     links: { title: "Important Links | StarberrySMP", description: "Official StarberrySMP links are coming soon." },
-    faq: { title: "StarberrySMP FAQ", description: "Short answers about joining StarberrySMP on Java or Bedrock." },
+    faq: { title: "StarberrySMP FAQ", description: "Short answers about joining StarberrySMP. PvP is off unless both players turn it on with /pvp." },
     join: { title: "How to Join StarberrySMP | Java & Bedrock", description: "Java and Bedrock can both join StarberrySMP. Server addresses are coming soon." },
     "getting-started": { title: "Getting Started | StarberrySMP", description: "Spawn at the Starberry Tree and start playing. Java and Bedrock are both welcome." },
     claims: { title: "Homes | StarberrySMP", description: "Homes on StarberrySMP are protected from grief." },

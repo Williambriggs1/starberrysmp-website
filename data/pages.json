@@ -7,27 +7,31 @@
     "sections": [
       {
         "title": "Community Conduct 🌿",
-        "html": "<ul class='clean-list'><li><strong>Be respectful.</strong> No harassment, bullying, hate, or trying to make someone feel unwelcome.</li><li><strong>Keep Starberry PG-13.</strong> That includes chat, builds, signs, books, skins, names, and links.</li><li><strong>No spam or unauthorized advertising.</strong> No spam, raids, or ads without staff permission.</li><li><strong>Keep public chat in English.</strong> So staff can moderate it.</li><li><strong>No impersonation.</strong> Don't pretend to be staff, players, or anyone else.</li><li><strong>Follow Discord's Terms of Service and Community Guidelines.</strong></li></ul>"
+        "html": "<ul class='clean-list'><li><strong>Be respectful.</strong> No harassment, bullying, witch hunting, discrimination, or hate.</li><li><strong>Keep Starberry PG-13.</strong> Chat, builds, skins, names, pictures, and posts stay free of anything explicit or excessively graphic.</li><li><strong>No spam or unauthorized advertising.</strong> No spam or ads, including unsolicited DMs, without staff permission.</li><li><strong>Keep public chat in English.</strong> Public chat stays in English so staff can moderate it.</li><li><strong>No impersonation.</strong> Don't pretend to be staff or another player, here or elsewhere.</li><li><strong>Follow Discord's Terms of Service and Community Guidelines.</strong></li></ul>"
       },
       {
         "title": "Safety & Privacy 🔒",
-        "html": "<ul class='clean-list'><li><strong>Protect personal information.</strong> Don't share or demand private details.</li><li><strong>No malicious links or cyber threats.</strong> No phishing, malware, or attack threats.</li><li><strong>Report concerns instead of escalating them.</strong> Open a ticket with <strong>Starling</strong>.</li></ul>"
+        "html": "<ul class='clean-list'><li><strong>Protect personal information.</strong> Don't share, ask for, or threaten to expose private information.</li><li><strong>No malicious links or cyber threats.</strong> No phishing, malware, or attack threats. That can be a permanent ban.</li><li><strong>Report concerns instead of escalating them.</strong> Open a ticket with <strong>Starling</strong>.</li></ul>"
       },
       {
         "title": "Homes & Shared Places 🏡",
-        "html": "<ul class='clean-list'><li><strong>No griefing or stealing.</strong> Leave other people's builds, storage, farms, and animals alone.</li><li><strong>Respect land and claims.</strong> Unless you're invited closer, settle at least <strong>50 blocks away from another claim</strong>.</li><li><strong>No claim abuse.</strong> Don't block, trap, or crowd someone with a claim.</li><li><strong>Respect community areas.</strong> Spawn, roads, and shared builds stay as they are.</li></ul>"
+        "html": "<ul class='clean-list'><li><strong>No griefing or stealing.</strong> Don't damage, change, or take another player's builds, storage, farms, animals, or things without permission.</li><li><strong>Respect land and claims.</strong> Unless you're invited closer, stay at least <strong>50 blocks away from another claim</strong>.</li><li><strong>No claim abuse.</strong> Don't use a claim to block, trap, or crowd someone, or to wall off a shared place.</li><li><strong>Respect community areas.</strong> Don't damage or block spawn, roads, or shared builds.</li></ul>"
       },
       {
         "title": "Fair Play ⚖️",
-        "html": "<ul class='clean-list'><li><strong>No bugs, dupes, or exploits.</strong> Report them. Don't use them.</li><li><strong>No unfair advantages.</strong> No hacked clients, x-ray, or other cheats.</li><li><strong>No AFK or macro abuse.</strong> No macros or unattended play to skip the game.</li><li><strong>No unconsented killing.</strong> Don't kill or trap another player unless you're in approved PvP.</li><li><strong>Do not intentionally cause lag.</strong> Don't build things meant to drag the server down.</li></ul>"
+        "html": "<ul class='clean-list'><li><strong>No bugs, dupes, or exploits.</strong> Don't use them. Report them.</li><li><strong>No unfair advantages.</strong> No hacked clients, x-ray, or combat and movement cheats.</li><li><strong>No AFK or macro abuse.</strong> No macros, auto-clickers, or leaving yourself running to get ahead.</li><li><strong>Do not intentionally cause lag.</strong> Don't build things meant to drag the server down.</li></ul>"
+      },
+      {
+        "title": "PvP ⚔️",
+        "html": "<ul class='clean-list'><li><strong>PvP is off by default.</strong> Use <span class='code-line'>/pvp</span> to turn it on or off for yourself.</li><li><strong>Both players have to opt in.</strong> You can only fight if you both have PvP on.</li><li><strong>Don't cheat with the toggle.</strong> Don't switch it off mid-fight to escape, and don't lure someone who has PvP off into traps or lava.</li></ul>"
       },
       {
         "title": "Trading 🤝",
-        "html": "<ul class='clean-list'><li><strong>No scamming.</strong> Don't lie in a trade or a deal.</li><li><strong>No real-money trading.</strong> Don't buy or sell in-game items, currency, services, or accounts for real money outside official StarberrySMP services.</li></ul>"
+        "html": "<ul class='clean-list'><li><strong>No scamming.</strong> Don't deceive someone in a trade or a deal.</li><li><strong>No real-money trading.</strong> Don't buy or sell in-game items, services, or accounts for real money, outside official StarberrySMP services.</li></ul>"
       },
       {
         "title": "Accounts & Support ⭐",
-        "html": "<ul class='clean-list'><li><strong>Alternate accounts:</strong> One Java account and one Bedrock account. Only one may be online at a time. Alts can't dodge limits or punishments.</li><li><strong>Account responsibility:</strong> Don't sell or share accounts to get around the rules. You're responsible for what happens on yours.</li><li><strong>Do not evade punishments.</strong> No alt, VPN, or shared-account dodges.</li><li><strong>Do not unnecessarily ping staff.</strong> Use <strong>Starling</strong> tickets.</li><li><strong>Do not abuse support systems.</strong> No ticket spam or false reports.</li></ul><div class='quote-card'>🌿 Rules can't cover every trick. Loopholes still count.</div>"
+        "html": "<ul class='clean-list'><li><strong>Alternate accounts:</strong> One Java account and one Bedrock account. Only one may be online at a time. Don't use an alt to dodge a punishment or the rules.</li><li><strong>Account responsibility:</strong> You're responsible for what happens on your account. Don't sell or share it to get around the rules.</li><li><strong>Do not evade punishments.</strong> Don't use an alt, a VPN, or a shared account to dodge a punishment.</li><li><strong>Do not unnecessarily ping staff.</strong> Use <strong>Starling</strong> tickets.</li><li><strong>Do not abuse support systems.</strong> No ticket spam or false reports.</li></ul><div class='quote-card'>🌿 Rules can't cover every trick. Loopholes still count.</div>"
       }
     ]
   },
@@ -52,6 +56,10 @@
       {
         "title": "Who can join? 🌐",
         "html": "<p>Java and Bedrock players can both join.</p>"
+      },
+      {
+        "title": "Is PvP on? ⚔️",
+        "html": "<p>PvP is off by default. <span class='code-line'>/pvp</span> turns it on or off for you. You can only fight if you both have it on. Don't switch it off mid-fight to escape, or lure someone who has it off into a trap or lava.</p>"
       },
       {
         "title": "What's the address? 🌱",

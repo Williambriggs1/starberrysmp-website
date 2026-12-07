@@ -1,6 +1,6 @@
 const RULE_ALIASES = new Set([
   "alts", "alt", "alternate", "grief", "griefing", "scam", "scamming",
-  "lag", "advertising", "ads", "doxxing", "exploits", "cheats", "rmt"
+  "lag", "advertising", "ads", "doxxing", "exploits", "cheats", "rmt", "pvp"
 ]);
 
 function clean(value) {
@@ -59,6 +59,7 @@ function helpText(prefix) {
   return [
     "**🍓 StarberrySMP Bot Commands**",
     `\`${prefix}alts\` — alternate-account rule`,
+    `\`${prefix}pvp\` — PvP rule`,
     `\`${prefix}rule <name>\` — server rule`,
     `\`${prefix}join\` — Java & Bedrock join info`,
     `\`${prefix}crop <name>\` — Starberry, Golden Starberry, or Starberry Seeds`,

@@ -18,7 +18,8 @@
     doxxing: "protect-personal-information",
     exploits: "no-bugs-dupes-or-exploits",
     cheats: "no-unfair-advantages",
-    rmt: "no-real-money-trading"
+    rmt: "no-real-money-trading",
+    pvp: "pvp-is-off-by-default"
   };
 
   function esc(value) {
