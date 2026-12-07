@@ -68,7 +68,7 @@ function setupSearch() {
       results.innerHTML = `
         <div class="search-empty-state">
           <span>✦</span>
-          <div><strong>Search the forest</strong><small>Try “alts”, “starberry”, “/back”, “farming”, “burger”, or “berry rank”.</small></div>
+          <div><strong>Search the forest</strong><small>Try “rules”, “join”, “starberry”, or “bedrock”.</small></div>
         </div>`;
       results.hidden = false;
       return;
@@ -259,7 +259,7 @@ function buildSearchIndex() {
     type: "crop",
     typeLabel: "CROP",
     snippet: crop.lore || crop.description,
-    keywords: `${crop.description} ${crop.lore || ""} ${(crop.uses || []).join(" ")}`
+    keywords: `${crop.description} ${crop.lore || ""} ${(crop.uses || []).join(" ")} starberry`
   }));
 
   state.foods.forEach(food => add({
@@ -273,9 +273,8 @@ function buildSearchIndex() {
     keywords: `${food.description} ${food.lore || ""} ${food.type} ${food.main_ingredient} ${(food.recipe || []).map(x => x.name).join(" ")}`
   }));
 
-  if (state.economy) {
-    add({ pageId: "economy", label: "Currency & Economy", category: "Gameplay", icon: "💰", type: "economy", typeLabel: "ECONOMY", snippet: state.economy.intro, keywords: JSON.stringify(state.economy) });
-    add({ pageId: "economy", label: state.economy.bank?.name || "The Bank", category: "Currency & Economy", icon: "🏦", type: "bank", typeLabel: "BANK", snippet: state.economy.bank?.description || "", keywords: JSON.stringify(state.economy.bank || {}) });
+  if (state.economy?.bank) {
+    add({ pageId: "economy", label: state.economy.bank.name || "The Bank", category: "Trade", icon: "🏦", type: "bank", typeLabel: "BANK", snippet: state.economy.bank.description || "", keywords: JSON.stringify(state.economy.bank) });
   }
 
   if (typeof seedCommandPage !== "undefined") {

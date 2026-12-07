@@ -96,18 +96,25 @@
     });
   }
 
+  function renderSecret(icon, title) {
+    return captureCard({
+      eyebrow: "STARBERRY",
+      icon,
+      title,
+      subtitle: "The forest hides secrets...",
+      body: `<div class="capture-note">Coming soon.</div>`
+    });
+  }
+
   function renderSkill() {
     const skill = state.skills.find(x => x.name.toLowerCase() === item || slug(x.name) === item);
-    if (!skill) return notFound("Skill", item);
-    const milestones = skill.milestones?.length
-      ? `<div class="capture-list">${skill.milestones.map(m => `<div><b>Level ${m.level}</b><span>${esc(m.reward)}</span></div>`).join("")}</div>`
-      : `<div class="capture-note">Milestones are still growing.</div>`;
+    if (!skill) return renderSecret("⭐", "Skills");
     return captureCard({
-      eyebrow: "STARBERRY SKILLS",
+      eyebrow: "STARBERRY",
       icon: skill.icon || "⭐",
       title: skill.name,
       subtitle: skill.short_description || skill.description,
-      body: `<p class="capture-description">${esc(skill.description)}</p>${milestones}`
+      body: `<p class="capture-description">${esc(skill.description || "The forest hides secrets...")}</p>`
     });
   }
 
@@ -115,14 +122,11 @@
     const crop = state.crops.find(x => x.id === item || slug(x.name) === item);
     if (!crop) return notFound("Crop", item);
     return captureCard({
-      eyebrow: "CUSTOM CROP",
+      eyebrow: "STARBERRY",
       icon: crop.icon || "🌱",
       title: crop.name,
       subtitle: crop.description,
-      body: `
-        ${crop.lore ? `<div class="capture-lore">✦ <em>${esc(crop.lore)}</em></div>` : ""}
-        <div class="capture-tags"><span><b>Growth</b>${esc(crop.growth)}</span><span><b>Harvest</b>${esc(crop.harvest)}</span></div>
-        <div class="capture-note"><strong>Used For:</strong> ${esc(crop.uses.join(", "))}</div>`
+      body: crop.lore ? `<div class="capture-lore">✦ <em>${esc(crop.lore)}</em></div>` : ""
     });
   }
 
@@ -130,57 +134,28 @@
     const food = state.foods.find(x => x.id === item || slug(x.name) === item);
     if (!food) return notFound("Food", item);
     return captureCard({
-      eyebrow: food.type?.toUpperCase() || "CUSTOM FOOD",
+      eyebrow: "STARBERRY",
       icon: food.icon || "🍽️",
       title: food.name,
       subtitle: food.description,
-      body: `
-        ${food.lore ? `<div class="capture-lore">✦ <em>${esc(food.lore)}</em></div>` : ""}
-        <div class="capture-tags"><span><b>Type</b>${esc(food.type)}</span><span><b>Main</b>${esc(food.main_ingredient)}</span></div>
-        <div class="capture-recipe"><small>RECIPE</small>${food.recipe.map(i => `<span>${i.amount}× ${esc(i.name)}</span>`).join("<b>+</b>")}</div>`
+      body: food.lore ? `<div class="capture-lore">✦ <em>${esc(food.lore)}</em></div>` : ""
     });
   }
 
-  function renderEconomy(bankOnly = false) {
-    const e = state.economy;
-    if (bankOnly) {
-      return captureCard({
-        eyebrow: "CURRENCY & ECONOMY",
-        icon: "🏦",
-        title: e.bank.name || "The Bank",
-        subtitle: e.bank.description,
-        body: `
-          <div class="capture-rate"><span>${e.bank.input_icon} ${e.bank.input_amount} ${esc(e.bank.input_item)}</span><b>→</b><strong>${e.bank.output_icon} $${e.bank.output_amount}</strong></div>
-          ${e.bank.additional_selling ? `<div class="capture-note">${esc(e.bank.additional_selling)}</div>` : ""}`
-      });
-    }
-    return captureCard({
-      eyebrow: "CURRENCY & ECONOMY",
-      icon: "💰",
-      title: "Starberry Economy",
-      subtitle: e.intro,
-      body: `
-        <p class="capture-description">${esc(e.currency_description)}</p>
-        <div class="capture-rate"><span>${e.bank.input_icon} ${e.bank.input_amount} ${esc(e.bank.input_item)}</span><b>→</b><strong>${e.bank.output_icon} $${e.bank.output_amount}</strong></div>
-        <div class="capture-note">🧺 QuickShop chests + 🧭 PlayerWarps keep trading player-driven.</div>`
-    });
+  function renderEconomy() {
+    return renderSecret("✨", "Trade");
   }
 
   function renderRank() {
     const ranks = typeof starberryRanks !== "undefined" ? starberryRanks : [];
     const rank = ranks.find(x => x.id === item || slug(x.name) === item);
-    if (!rank) return notFound("Rank", item);
+    if (!rank) return renderSecret("💖", "Supporter");
     return captureCard({
-      eyebrow: rank.type.toUpperCase(),
-      icon: rank.icon,
+      eyebrow: rank.type ? rank.type.toUpperCase() : "STARBERRY",
+      icon: rank.icon || "🍓",
       title: rank.name,
       subtitle: rank.description,
-      body: `
-        <div class="capture-tags">
-          <span><b>SetHome Limit</b>${rank.home_limit}</span>
-          <span><b>QuickShop Limit</b>${rank.quickshop_limit}</span>
-        </div>
-        <div class="capture-list" style="margin-top:12px;">${rank.perks.map(perk => `<div><b>✦</b><span>${esc(perk)}</span></div>`).join("")}</div>`
+      body: `<div class="capture-note">The forest hides secrets...</div>`
     });
   }
 
@@ -196,8 +171,7 @@
     else if (captureType === "skill") html = renderSkill();
     else if (captureType === "crop") html = renderCrop();
     else if (captureType === "food") html = renderFood();
-    else if (captureType === "economy") html = renderEconomy(false);
-    else if (captureType === "bank") html = renderEconomy(true);
+    else if (captureType === "economy" || captureType === "bank") html = renderEconomy();
     else if (captureType === "rank") html = renderRank();
     else html = notFound("Capture", captureType);
 
@@ -209,8 +183,8 @@
   let attempts = 0;
   const wait = setInterval(() => {
     attempts++;
-    const coreReady = typeof state !== "undefined" && state.navigation && state.server && state.crops.length && state.foods.length && state.skills.length && state.economy;
-    const rankReady = captureType !== "rank" || (typeof starberryRanks !== "undefined" && starberryRanks.length);
+    const coreReady = typeof state !== "undefined" && state.navigation && state.server && Array.isArray(state.crops) && Array.isArray(state.foods) && state.economy;
+    const rankReady = captureType !== "rank" || (typeof starberryRanks !== "undefined" && Array.isArray(starberryRanks));
     if (coreReady && rankReady) {
       clearInterval(wait);
       renderCapture();

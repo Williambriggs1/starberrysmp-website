@@ -75,11 +75,8 @@ function renderPage(id) {
   let page;
   if (id === "welcome") page = buildWelcomePage();
   else if (id === "join") page = buildJoinPage();
-  else if (id === "skills") page = buildSkillsPage();
   else if (id === "crops") page = buildCropsPage();
   else if (id === "food") page = buildFoodPage();
-  else if (id === "economy") page = buildEconomyPage();
-  else if (id === "cosmetics") page = buildCosmeticsPage();
   else page = state.pages[id];
 
   const target = document.getElementById("page");
@@ -134,8 +131,22 @@ function creatorCredit(item) {
   return `<div class="creator-credit"><span>✦</span><span>${role}: <strong>${name}</strong></span></div>`;
 }
 
+function itemMedia(item) {
+  if (item.media?.src) {
+    return `<div class="entry-media"><img class="entry-image" src="${item.media.src}" alt="${item.name}"></div>`;
+  }
+  return `<div class="entry-media"><div class="media-fallback">${item.icon || "🍓"}</div></div>`;
+}
+
 function buildWelcomePage() {
   const s = state.server;
+  const items = [...state.crops, ...state.foods];
+  const starberry = state.crops.find(crop => crop.id === "starberry") || items[0];
+  const names = items.map(item => item.name);
+  const nameList = names.length < 2
+    ? names.join("")
+    : `${names.slice(0, -1).join(", ")}, and ${names[names.length - 1]}`;
+
   return {
     category: "THE FOREST",
     eyebrow: "The Starberry Forest",
@@ -143,32 +154,20 @@ function buildWelcomePage() {
     intro: s.tagline,
     sections: [
       {
-        title: "About Starberry 🌿",
-        html: `<p>${s.about}</p><div class="quote-card"><strong>${s.motto}</strong></div>`
+        title: "The Starberry Tree 🌳",
+        html: `<p>At spawn, the Starberry Tree grows when players leave offerings at its altar. As it rises, the whole forest shares in what it unlocks.</p><div class="quote-card"><strong>What those gifts become is part of the fun.</strong></div>`
       },
       {
-        title: "What can you expect? ⭐",
-        html: `
-          <div class="feature-grid">
-            ${state.skills.map(skill => `<div class="feature"><strong>${skill.icon} ${skill.name}</strong><span>${skill.short_description}</span></div>`).join("")}
-            <div class="feature"><strong>🌱 Custom Crops</strong><span>New crops and foods that expand survival without replacing vanilla gameplay.</span></div>
-            <div class="feature"><strong>🌐 Crossplay</strong><span>Designed for both Java and Bedrock players.</span></div>
-          </div>`
+        title: "In the leaves ✨",
+        html: `<div class="feature-grid"><div class="feature"><strong>✨ Starfall</strong><span>Stars fall from the sky near players. The forest hides secrets...</span></div><div class="feature"><strong>🍃 Built light</strong><span>${s.about}</span></div></div>`
       },
       {
-        title: "Joining Information 🌱",
-        html: `
-          <ul class="clean-list">
-            <li><strong>Java IP:</strong> ${s.java_address}</li>
-            <li><strong>Bedrock Address:</strong> ${s.bedrock_address}</li>
-            <li><strong>Bedrock Port:</strong> ${s.bedrock_port}</li>
-            <li><strong>Version:</strong> ${s.version}</li>
-          </ul>
-          <a class="button" href="#join">View joining guide</a>`
+        title: "From the forest 🍓",
+        html: starberry ? `<article class="catalog-card">${itemMedia(starberry)}<div class="catalog-details"><span class="item-tag">STARBERRY</span><h3>${starberry.name}</h3><p>${nameList}.</p><div class="quote-card">${starberry.lore || ""}</div></div></article>` : ""
       },
       {
-        title: "Development 🍓",
-        html: `<ul class="clean-list">${s.timeline.map(x => `<li><strong>${x.label}:</strong> ${x.value}</li>`).join("")}</ul><div class="quote-card">🌱 ${s.development_note}</div>`
+        title: "Find the forest 🌱",
+        html: `<ul class="clean-list"><li><strong>Java:</strong> <span class="code-line">${s.java_address}</span></li><li><strong>Bedrock:</strong> <span class="code-line">${s.bedrock_address}</span></li><li><strong>Bedrock Port:</strong> <span class="code-line">${s.bedrock_port}</span></li><li><strong>Version:</strong> ${s.version}</li></ul><a class="button" href="#join">How to join</a><div class="quote-card">🌱 ${s.development_note}</div>`
       }
     ]
   };
@@ -180,7 +179,7 @@ function buildJoinPage() {
     category: "GETTING STARTED",
     eyebrow: "Getting Started",
     title: "🌱 How To Join",
-    intro: "Everything you need to connect to StarberrySMP from Java or Bedrock.",
+    intro: "Java and Bedrock can both find the forest.",
     sections: [
       {
         title: "Server Info 🍓",
@@ -198,111 +197,33 @@ function buildJoinPage() {
   };
 }
 
-function buildSkillsPage() {
-  return {
-    category: "GAMEPLAY",
-    eyebrow: "Gameplay",
-    title: "⭐ Skills",
-    intro: "Long-term progression that rewards the things you already do in survival.",
-    sections: [
-      {
-        title: "Core Skills 🌿",
-        html: `<div class="feature-grid">${state.skills.map(skill => `<div class="feature"><strong>${skill.icon} ${skill.name}</strong><span>${skill.description}</span></div>`).join("")}</div>`
-      },
-      ...state.skills.map(skill => ({
-        title: `${skill.name} Milestones ${skill.icon}`,
-        html: skill.milestones.length
-          ? `<ul class="clean-list">${skill.milestones.map(m => `<li><strong>Level ${m.level}:</strong> ${m.reward}</li>`).join("")}</ul>`
-          : `<div class="quote-card">Milestones coming soon.</div>`
-      }))
-    ]
-  };
+function catalogCard(item, tag) {
+  return `<article class="catalog-card">${itemMedia(item)}<div class="catalog-details"><span class="item-tag">${tag}</span><h3>${item.icon || ""} ${item.name}</h3><p>${item.description || ""}</p>${item.lore ? `<div class="quote-card">${item.lore}</div>` : ""}${creatorCredit(item)}</div></article>`;
 }
 
 function buildCropsPage() {
-  const cards = state.crops.map(crop => `
-    <article class="catalog-card" style="grid-template-columns:1fr;margin:0;padding:14px;min-width:0;">
-      <div class="catalog-details" style="padding:0;">
-        <span class="item-tag">CUSTOM CROP</span>
-        <h3 style="margin:4px 0 6px;font-size:22px;">${crop.icon || "🌱"} ${crop.name}</h3>
-        <p style="margin:0 0 10px;font-size:14px;line-height:1.55;">${crop.description}</p>
-        <div class="stat-row">
-          <span><strong>Growth:</strong> ${crop.growth}</span>
-          <span><strong>Harvest:</strong> ${crop.harvest}</span>
-          <span><strong>Used For:</strong> ${crop.uses.join(", ")}</span>
-        </div>
-        ${creatorCredit(crop)}
-      </div>
-    </article>`).join("");
-
   return {
-    category: "GAMEPLAY",
-    eyebrow: "Gameplay",
-    title: "🌱 Custom Crops",
-    intro: "Discover new crops that add variety to farming while keeping the system simple and vanilla-friendly.",
+    category: "THE FOREST",
+    eyebrow: "The Starberry Forest",
+    title: "🍓 Starberry",
+    intro: "A few fruits of the forest.",
     sections: [{
-      title: "Crop Collection 🌿",
-      html: `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px;align-items:stretch;">${cards}</div>`
+      title: "In the garden 🌿",
+      html: state.crops.map(crop => catalogCard(crop, "STARBERRY")).join("")
     }]
   };
 }
 
 function buildFoodPage() {
-  const cards = state.foods.map(food => `
-    <article class="catalog-card" style="grid-template-columns:1fr;margin:0;padding:14px;min-width:0;">
-      <div class="catalog-details" style="padding:0;">
-        <span class="item-tag">CUSTOM FOOD</span>
-        <h3 style="margin:4px 0 6px;font-size:22px;">${food.icon || "🍽️"} ${food.name}</h3>
-        <p style="margin:0 0 10px;font-size:14px;line-height:1.55;">${food.description}</p>
-        <div class="stat-row" style="margin-bottom:10px;">
-          <span><strong>Type:</strong> ${food.type}</span>
-          <span><strong>Main:</strong> ${food.main_ingredient}</span>
-        </div>
-        <div style="font-size:12px;color:#aebbae;line-height:1.55;"><strong>Recipe:</strong> ${food.recipe.map(i => `${i.amount}× ${i.name}`).join(" + ")}</div>
-        ${creatorCredit(food)}
-      </div>
-    </article>`).join("");
-
   return {
-    category: "GAMEPLAY",
-    eyebrow: "Gameplay",
-    title: "🥧 Cooking & Food",
-    intro: "Turn crops and familiar ingredients into cozy foods with straightforward recipes.",
+    category: "THE FOREST",
+    eyebrow: "The Starberry Forest",
+    title: "🥧 Starberry Pie",
+    intro: "A forest favorite.",
     sections: [{
-      title: "Recipe Collection 🍽️",
-      html: `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px;align-items:stretch;">${cards}</div>`
+      title: "From the kitchen ✨",
+      html: state.foods.map(food => catalogCard(food, "STARBERRY")).join("") || `<div class="quote-card">The forest hides secrets...</div>`
     }]
-  };
-}
-
-function buildCosmeticsPage() {
-  return {
-    category: "GETTING STARTED",
-    eyebrow: "Collection",
-    title: "✨ Cosmetics",
-    intro: "Browse cosmetic items and see who created each piece.",
-    sections: state.cosmetics.map(item => ({
-      title: item.name,
-      html: `<div class="catalog-card" style="grid-template-columns:1fr;"><div class="catalog-details"><span class="item-tag">${item.category || "COSMETIC"}</span><h3>${item.name}</h3><p>${item.description}</p>${item.availability ? `<div class="stat-row"><span><strong>Availability:</strong> ${item.availability}</span></div>` : ""}${creatorCredit(item)}</div></div>`
-    }))
-  };
-}
-
-function buildEconomyPage() {
-  const e = state.economy;
-  return {
-    category: "GAMEPLAY",
-    eyebrow: "Gameplay",
-    title: "💰 Currency & Bank",
-    intro: e.intro,
-    sections: [
-      { title: "Currency 💵", html: `<p>${e.currency_description}</p><div class="quote-card"><strong>${e.currency_goal}</strong></div>` },
-      {
-        title: "The Bank 🏦",
-        html: `<p>${e.bank.description}</p><div class="bank-rate"><div class="bank-item"><span class="bank-icon">${e.bank.input_icon}</span><div><small>SELL</small><strong>${e.bank.input_amount} ${e.bank.input_item}</strong></div></div><div class="bank-arrow">→</div><div class="bank-item payout"><span class="bank-icon">${e.bank.output_icon}</span><div><small>RECEIVE</small><strong>$${e.bank.output_amount}</strong></div></div></div><div class="notice"><strong>Bank Rate:</strong> ${e.bank.input_amount} ${e.bank.input_item} = $${e.bank.output_amount}</div>`
-      },
-      { title: "Why this baseline? ✦", html: `<p>${e.bank.reason}</p>` }
-    ]
   };
 }
 
