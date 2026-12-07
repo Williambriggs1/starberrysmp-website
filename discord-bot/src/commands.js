@@ -1,9 +1,7 @@
 const RULE_ALIASES = new Set([
   "alts", "alt", "alternate", "grief", "griefing", "scam", "scamming",
-  "lag", "advertising", "ads", "doxxing", "exploits", "cheats", "rmt"
+  "lag", "advertising", "ads", "doxxing", "exploits", "cheats", "rmt", "pvp"
 ]);
-
-const SKILL_SHORTCUTS = new Set(["farming", "mining", "foraging", "fishing"]);
 
 function clean(value) {
   return String(value || "").trim().toLowerCase().replace(/[^a-z0-9 _-]/g, "").slice(0, 80);
@@ -19,25 +17,16 @@ function parseCommand(content, prefix) {
   const query = clean(rest.join(" "));
 
   if (RULE_ALIASES.has(name)) return { type: "rule", item: name, label: name };
-  if (SKILL_SHORTCUTS.has(name)) return { type: "skill", item: name, label: name };
 
   switch (name) {
     case "rule":
       return query ? { type: "rule", item: query, label: query } : { error: `Usage: ${prefix}rule <rule>` };
     case "join":
       return { type: "join", item: "", label: "join" };
-    case "skill":
-      return query ? { type: "skill", item: query, label: query } : { error: `Usage: ${prefix}skill <farming|mining|foraging|fishing>` };
     case "crop":
-      return query ? { type: "crop", item: query, label: query } : { error: `Usage: ${prefix}crop <crop name>` };
+      return query ? { type: "crop", item: query, label: query } : { error: `Usage: ${prefix}crop <starberry|golden starberry|starberry seeds>` };
     case "food":
-      return query ? { type: "food", item: query, label: query } : { error: `Usage: ${prefix}food <food name>` };
-    case "economy":
-      return { type: "economy", item: "", label: "economy" };
-    case "bank":
-      return { type: "bank", item: "", label: "bank" };
-    case "rank":
-      return query ? { type: "rank", item: query, label: query } : { error: `Usage: ${prefix}rank <seed|sprout|bloom|berry|starfruit>` };
+      return query ? { type: "food", item: query, label: query } : { error: `Usage: ${prefix}food <starberry pie>` };
     case "help":
     case "starberry":
       return { help: true };
@@ -60,12 +49,8 @@ function guideUrl(siteUrl, command) {
   const paths = {
     rule: "/rules/",
     join: "/join/",
-    skill: "/skills/",
     crop: "/crops/",
-    food: "/food/",
-    economy: "/economy/",
-    bank: "/economy/",
-    rank: "/ranks/"
+    food: "/food/"
   };
   return new URL(paths[command.type] || "/", siteUrl).toString();
 }
@@ -74,15 +59,11 @@ function helpText(prefix) {
   return [
     "**🍓 StarberrySMP Bot Commands**",
     `\`${prefix}alts\` — alternate-account rule`,
+    `\`${prefix}pvp\` — PvP rule`,
     `\`${prefix}rule <name>\` — server rule`,
     `\`${prefix}join\` — Java & Bedrock join info`,
-    `\`${prefix}farming\`, \`${prefix}mining\`, \`${prefix}foraging\`, \`${prefix}fishing\` — skill card`,
-    `\`${prefix}skill <name>\` — skill card`,
-    `\`${prefix}crop <name>\` — custom crop`,
-    `\`${prefix}food <name>\` — recipe / food`,
-    `\`${prefix}economy\` — economy overview`,
-    `\`${prefix}bank\` — bank rate`,
-    `\`${prefix}rank <name>\` — Seed → Starfruit rank info`
+    `\`${prefix}crop <name>\` — Starberry, Golden Starberry, or Starberry Seeds`,
+    `\`${prefix}food <name>\` — Starberry Pie`
   ].join("\n");
 }
 

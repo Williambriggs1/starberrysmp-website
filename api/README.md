@@ -18,15 +18,15 @@ Starling downloads this manifest and interprets it generically. Starberry conten
 
 ## Data sources
 
-The manifest currently exposes the existing website data under `/data/`, including rules/pages, server information, skills, crops, foods, economy, and ranks.
+The manifest exposes the public website data under `/data/`: rules, server info, starberry items, and starberry foods. Unreleased systems are not listed as commands.
 
 Normal content changes only require editing the website data files. Starling fetches those files live when commands are used.
 
 ## Adding future content
 
-### Add a new crop, food, skill, or rank
+### Add a starberry item or food
 
-Add it to the matching `/data/*.json` file. List commands and autocomplete automatically discover the new entry; no bot code change is required.
+Add it to `/data/crops.json` or `/data/foods.json`. List commands and autocomplete discover the new entry; no bot code change is required.
 
 ### Add a new informational slash command
 

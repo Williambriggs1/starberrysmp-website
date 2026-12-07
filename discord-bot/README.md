@@ -5,18 +5,14 @@ A lightweight Discord helper bot for StarberrySMP. The website remains the sourc
 ## Commands
 
 - `!alts` — alternate-account rule
+- `!pvp` — PvP rule
 - `!rule <name>` — any server rule
 - `!join` — Java & Bedrock join info
-- `!farming`, `!mining`, `!foraging`, `!fishing`
-- `!skill <name>`
-- `!crop <name>`
-- `!food <name>`
-- `!economy`
-- `!bank`
-- `!rank <seed|sprout|bloom|berry|starfruit>`
+- `!crop <name>` — Starberry, Golden Starberry, or Starberry Seeds
+- `!food <name>` — Starberry Pie
 - `!help`
 
-The rule aliases already supported by the website also work directly: `!grief`, `!scam`, `!lag`, `!doxxing`, `!exploits`, `!cheats`, and `!rmt`.
+The rule aliases already supported by the website also work directly: `!grief`, `!scam`, `!lag`, `!doxxing`, `!exploits`, `!cheats`, `!rmt`, and `!pvp`.
 
 ## Bloom setup
 

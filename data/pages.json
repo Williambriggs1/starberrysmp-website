@@ -3,35 +3,35 @@
     "category": "THE FOREST",
     "title": "📜 Server Rules",
     "eyebrow": "THE FOREST",
-    "intro": "StarberrySMP is a welcoming PG-13 community. These rules apply across the Minecraft server, Discord, and other official Starberry spaces.",
+    "intro": "A welcoming PG-13 community. These rules cover the server, Discord, and other official Starberry spaces.",
     "sections": [
       {
         "title": "Community Conduct 🌿",
-        "html": "<ul class='clean-list'><li><strong>Be respectful.</strong> Harassment, bullying, witch hunting, discrimination, hate speech, targeted insults, or behavior intended to make others feel unwelcome is not allowed.</li><li><strong>Keep Starberry PG-13.</strong> Do not say, build, display, name, roleplay, post, or create sexually explicit, excessively graphic, hateful, discriminatory, or otherwise inappropriate content. This includes chat, builds, signs, books, maps, item names, skins, usernames, profile pictures, bios, images, videos, and links.</li><li><strong>No spam or unauthorized advertising.</strong> Do not spam messages, reactions, images, links, server invites, advertisements, or unsolicited promotional DMs without staff permission.</li><li><strong>Keep public chat in English.</strong> Public channels and server chat should remain in English so staff can properly moderate them.</li><li><strong>No impersonation.</strong> Do not impersonate staff, players, creators, or other community members in or outside official Starberry spaces.</li><li><strong>Follow Discord's Terms of Service and Community Guidelines.</strong></li></ul>"
+        "html": "<ul class='clean-list'><li><strong>Be respectful.</strong> No harassment, bullying, witch hunting, discrimination, or hate.</li><li><strong>Keep Starberry PG-13.</strong> Chat, builds, skins, names, pictures, and posts stay free of anything explicit or excessively graphic.</li><li><strong>No spam or unauthorized advertising.</strong> No spam or ads, including unsolicited DMs, without staff permission.</li><li><strong>Keep public chat in English.</strong> Public chat stays in English so staff can moderate it.</li><li><strong>No impersonation.</strong> Don't pretend to be staff or another player, here or elsewhere.</li><li><strong>Follow Discord's Terms of Service and Community Guidelines.</strong></li></ul>"
       },
       {
         "title": "Safety & Privacy 🔒",
-        "html": "<ul class='clean-list'><li><strong>Protect personal information.</strong> Do not publish, request, threaten to expose, or distribute private information such as real names, addresses, phone numbers, emails, passwords, financial information, or other sensitive details.</li><li><strong>No malicious links or cyber threats.</strong> IP grabbers, phishing links, malware, token grabbers, DDoS threats or attempts, hacking threats, and similar malicious activity are prohibited and may result in a permanent ban.</li><li><strong>Report concerns instead of escalating them.</strong> If you see rule-breaking behavior or something that makes you feel unsafe, open a ticket with <strong>Starling</strong> so staff can review it.</li></ul>"
+        "html": "<ul class='clean-list'><li><strong>Protect personal information.</strong> Don't share, ask for, or threaten to expose private information.</li><li><strong>No malicious links or cyber threats.</strong> No phishing, malware, or attack threats. That can be a permanent ban.</li><li><strong>Report concerns instead of escalating them.</strong> Open a ticket with <strong>Starling</strong>.</li></ul>"
       },
       {
-        "title": "Property, Claims & Community Areas 🏡",
-        "html": "<ul class='clean-list'><li><strong>No griefing or stealing.</strong> Do not damage, modify, take from, or interfere with another player's builds, storage, farms, animals, or belongings without permission.</li><li><strong>Respect land and claims.</strong> Give players room to build and expand. Unless you have permission, try to settle at least <strong>50 blocks away from another claim</strong>.</li><li><strong>No claim abuse.</strong> Do not use claims to surround, block, trap, inconvenience, or intentionally interfere with players or public areas.</li><li><strong>Respect community areas.</strong> Do not damage, alter, obstruct, or misuse spawn, roads, public farms, event areas, shared builds, or other community spaces.</li></ul>"
+        "title": "Homes & Shared Places 🏡",
+        "html": "<ul class='clean-list'><li><strong>No griefing or stealing.</strong> Don't damage, change, or take another player's builds, storage, farms, animals, or things without permission.</li><li><strong>Respect land and claims.</strong> Unless you're invited closer, stay at least <strong>50 blocks away from another claim</strong>.</li><li><strong>No claim abuse.</strong> Don't use a claim to block, trap, or crowd someone, or to wall off a shared place.</li><li><strong>Respect community areas.</strong> Don't damage or block spawn, roads, or shared builds.</li></ul>"
       },
       {
-        "title": "Fair Gameplay ⚖️",
-        "html": "<ul class='clean-list'><li><strong>No bugs, dupes, or exploits.</strong> Do not intentionally abuse unintended mechanics for personal gain. Report them to staff instead.</li><li><strong>No unfair advantages.</strong> Hacked clients, x-ray, combat or movement cheats, unauthorized automation, and other tools that provide an unfair advantage are not allowed.</li><li><strong>No AFK or macro abuse.</strong> Do not use macros, auto-clickers, scripts, or unattended methods to bypass intended gameplay, progression, or server systems.</li><li><strong>No unconsented killing.</strong> Do not intentionally kill, trap, or cause the death of another player without their consent unless participating in an approved PvP activity.</li><li><strong>Do not intentionally cause lag.</strong> Do not create or operate machines, farms, entities, redstone systems, or other setups intended to negatively affect server performance.</li></ul>"
+        "title": "Fair Play ⚖️",
+        "html": "<ul class='clean-list'><li><strong>No bugs, dupes, or exploits.</strong> Don't use them. Report them.</li><li><strong>No unfair advantages.</strong> No hacked clients, x-ray, or combat and movement cheats.</li><li><strong>No AFK or macro abuse.</strong> No macros, auto-clickers, or leaving yourself running to get ahead.</li><li><strong>Do not intentionally cause lag.</strong> Don't build things meant to drag the server down.</li></ul>"
       },
       {
-        "title": "Economy & Trading 💰",
-        "html": "<ul class='clean-list'><li><strong>No scamming.</strong> Do not intentionally deceive players during trades, shops, services, or agreements.</li><li><strong>No economy abuse.</strong> Do not manipulate the economy through exploits, alternate accounts, unintended prices, or other abusive methods.</li><li><strong>No real-money trading.</strong> Players may not buy, sell, or trade in-game items, currency, services, or accounts for real-world money outside official StarberrySMP services.</li></ul>"
+        "title": "PvP ⚔️",
+        "html": "<ul class='clean-list'><li><strong>PvP is off by default.</strong> Use <span class='code-line'>/pvp</span> to turn it on or off for yourself.</li><li><strong>Both players have to opt in.</strong> You can only fight if you both have PvP on.</li><li><strong>Don't cheat with the toggle.</strong> You can't turn PvP off for a short time after combat. Don't abuse the toggle, and don't lure someone who has PvP off into traps or lava.</li></ul>"
       },
       {
-        "title": "Accounts & Punishments 👤",
-        "html": "<ul class='clean-list'><li><strong>Alternate accounts:</strong> Each player may use up to <strong>one Java account and one Bedrock account</strong>, but only <strong>one account may be online at a time</strong>. Alternate accounts may not be used to bypass limits, rewards, progression, or punishments.</li><li><strong>Account responsibility:</strong> Accounts may not be sold, traded, or shared to bypass server rules, limits, rewards, or punishments. You are responsible for activity that occurs on your account.</li><li><strong>Do not evade punishments.</strong> Do not use alternate accounts, VPNs, account sharing, or other methods to bypass warnings, mutes, bans, restrictions, or moderation actions.</li></ul>"
+        "title": "Trading 🤝",
+        "html": "<ul class='clean-list'><li><strong>No scamming.</strong> Don't deceive someone in a trade or a deal.</li><li><strong>No real-money trading.</strong> Don't pay another player real money for diamonds or items, and don't sell items, services, or accounts for real money.</li></ul>"
       },
       {
-        "title": "Support & Staff ⭐",
-        "html": "<ul class='clean-list'><li><strong>Do not unnecessarily ping staff.</strong> Use the appropriate support channels and <strong>Starling</strong> tickets whenever possible instead of repeatedly tagging or DMing staff.</li><li><strong>Do not abuse support systems.</strong> Do not spam tickets, submit knowingly false reports, repeatedly open the same issue, or intentionally misuse staff support systems.</li></ul><div class='quote-card'>🌿 Rules cannot cover every possible situation. Attempts to exploit loopholes or deliberately work around the intent of these rules may still result in moderation action.</div>"
+        "title": "Accounts & Support ⭐",
+        "html": "<ul class='clean-list'><li><strong>Alternate accounts:</strong> One Java account and one Bedrock account. Only one may be online at a time. Don't use an alt to dodge a punishment or the rules.</li><li><strong>Account responsibility:</strong> You're responsible for what happens on your account. Don't share your account.</li><li><strong>Do not evade punishments.</strong> Don't use an alt or a VPN to dodge a punishment.</li><li><strong>Do not unnecessarily ping staff.</strong> Use <strong>Starling</strong> tickets.</li><li><strong>Do not abuse support systems.</strong> No ticket spam or false reports.</li></ul><div class='quote-card'>🌿 Rules can't cover every trick. Loopholes still count.</div>"
       }
     ]
   },
@@ -39,11 +39,11 @@
     "category": "THE FOREST",
     "title": "🔗 Important Links",
     "eyebrow": "THE FOREST",
-    "intro": "Discord, store, voting, map, and social links can live here.",
+    "intro": "Official links will live here.",
     "sections": [
       {
         "title": "Coming Soon 🌱",
-        "html": "<p>Discord, store, voting, map, and social links can live here.</p><div class='quote-card'>This page is ready for your final Starberry information.</div>"
+        "html": "<p>Discord, store, and social links aren't posted yet.</p><div class='quote-card'>Coming soon.</div>"
       }
     ]
   },
@@ -51,11 +51,27 @@
     "category": "THE FOREST",
     "title": "❓ FAQ",
     "eyebrow": "THE FOREST",
-    "intro": "Common questions about crossplay, resets, claims, ranks, and gameplay.",
+    "intro": "A few short answers. The forest is keeping the rest.",
     "sections": [
       {
-        "title": "Coming Soon 🌱",
-        "html": "<p>Common questions about crossplay, resets, claims, ranks, and gameplay.</p><div class='quote-card'>This page is ready for your final Starberry information.</div>"
+        "title": "Who can join? 🌐",
+        "html": "<p>Java and Bedrock players can both join.</p>"
+      },
+      {
+        "title": "Is PvP on? ⚔️",
+        "html": "<p>PvP is off by default. <span class='code-line'>/pvp</span> turns it on or off for you. You can only fight if you both have it on. You can't turn it off for a short time after combat. Don't abuse the toggle, or lure someone who has it off into a trap or lava.</p>"
+      },
+      {
+        "title": "What's the address? 🌱",
+        "html": "<p>Coming soon.</p><a class='button' href='#join'>How to join</a>"
+      },
+      {
+        "title": "What is the Starberry Tree? 🌳",
+        "html": "<p>A shared tree at spawn. Offerings at its altar help it grow, and everyone shares in what it unlocks.</p>"
+      },
+      {
+        "title": "When does it open? ✨",
+        "html": "<div class='quote-card'>The forest is still growing.</div>"
       }
     ]
   },
@@ -63,67 +79,27 @@
     "category": "GETTING STARTED",
     "title": "🏡 Getting Started",
     "eyebrow": "GETTING STARTED",
-    "intro": "StarberrySMP is Minecraft at its core — familiar survival gameplay with a few cozy progression systems layered naturally on top.",
+    "intro": "Spawn at the Starberry Tree. Then just play.",
     "sections": [
       {
-        "title": "Your First Steps 🌲",
-        "html": "<p>When you first join StarberrySMP, you can play almost exactly how you would in vanilla Minecraft. Explore, gather resources, build a home, mine, farm, fish, and settle wherever the forest takes you.</p><p>You'll begin with a simple set of <strong>custom wooden tools and armor</strong> to help you get started. From there, normal Minecraft progression takes over.</p><div class='quote-card'>🍓 There is no complicated tutorial or locked progression path — just start playing Minecraft.</div>"
+        "title": "First steps 🌲",
+        "html": "<p>Look around spawn, pick a direction, and play Minecraft. Java and Bedrock are both welcome.</p><div class='quote-card'>🍓 There isn't a long tutorial. The forest would rather you wander.</div>"
       },
       {
-        "title": "Skills Grow With You ⭐",
-        "html": "<p>You do not need to select a class, activate a job, or grind special quests to level your skills. Your skills improve <strong>naturally through gameplay</strong>.</p><ul class='clean-list'><li><strong>Farming</strong> grows as you farm and harvest crops.</li><li><strong>Mining</strong> grows as you mine.</li><li><strong>Foraging</strong> grows as you gather natural wood and explore the forest.</li><li><strong>Fishing</strong> grows as you fish.</li></ul><p>As your skills level up, you'll gradually unlock new perks and features that complement normal survival gameplay.</p>"
-      },
-      {
-        "title": "Unlocking Custom Crops 🌱",
-        "html": "<p>Custom crops are tied to your <strong>Farming skill</strong>. As your Farming level increases, new crops become available for you to grow and use.</p><p>This means you are not handed every custom crop on day one. Your farm slowly expands alongside your progression, giving you new ingredients and recipes to discover as you continue playing.</p>"
-      },
-      {
-        "title": "Find a Place to Call Home 🏡",
-        "html": "<p>Once you've found an area you like, build however you normally would in Minecraft. Before getting too far into your build, we recommend protecting the area with a land claim.</p><a class='button' href='#claims'>View the Claiming Guide</a>"
-      },
-      {
-        "title": "What Should I Do Next? ✨",
-        "html": "<div class='feature-grid'><div class='feature'><strong>🌲 Explore</strong><span>Head into the world and find somewhere that feels like home.</span></div><div class='feature'><strong>🏡 Build</strong><span>Start your base and protect it with a claim.</span></div><div class='feature'><strong>⭐ Play Naturally</strong><span>Mine, farm, forage, and fish to level your skills as you play.</span></div><div class='feature'><strong>🌱 Grow Your Farm</strong><span>Raise your Farming level to unlock more custom crops and foods.</span></div></div>"
+        "title": "Your home 🏡",
+        "html": "<p>Homes are protected from grief. Give neighbors room to build.</p>"
       }
     ]
   },
   "claims": {
     "category": "GETTING STARTED",
-    "title": "🪧 How To Claim",
+    "title": "🪧 Homes",
     "eyebrow": "GETTING STARTED",
-    "intro": "Protect your home, builds, storage, farms, and belongings with GriefPrevention land claims.",
+    "intro": "Grief stays out.",
     "sections": [
       {
-        "title": "What is GriefPrevention? 🌿",
-        "html": "<p>StarberrySMP uses <strong>GriefPrevention</strong> to protect player builds and belongings. A claim creates a protected area where other players cannot freely break blocks, open containers, or modify your build unless you give them permission.</p><div class='quote-card'><strong>We recommend claiming your home as soon as you find a place to settle.</strong></div>"
-      },
-      {
-        "title": "Creating a Claim 🪏",
-        "html": "<ol class='steps'><li>Hold a <strong>Golden Shovel</strong>.</li><li>Right-click one corner of the area you want to protect.</li><li>Walk to the opposite corner of your build or property.</li><li>Right-click the opposite corner with the Golden Shovel.</li><li>Your claim will be created between those two points.</li></ol><p>Your claim protects the vertical space within the claimed area, so you do not need to claim each floor separately.</p>"
-      },
-      {
-        "title": "Claim Blocks ✨",
-        "html": "<p>Claims use <strong>Claim Blocks</strong>. Larger claims require more Claim Blocks, and you can earn additional Claim Blocks as you play.</p><p>If you do not have enough available Claim Blocks, you will need to make the claim smaller or earn more before expanding it.</p>"
-      },
-      {
-        "title": "Managing Your Claim 🏡",
-        "html": "<ul class='clean-list'><li><span class='code-line'>/trust &lt;player&gt;</span> — allows another player to build and interact inside your claim.</li><li><span class='code-line'>/untrust &lt;player&gt;</span> — removes a player's access.</li><li><span class='code-line'>/trustlist</span> — shows who currently has permission in your claim.</li><li><span class='code-line'>/abandonclaim</span> — removes the claim you are standing in and returns the Claim Blocks.</li><li><span class='code-line'>/abandonallclaims</span> — removes all of your claims.</li></ul>"
-      },
-      {
-        "title": "Resizing a Claim 🌱",
-        "html": "<p>To resize an existing claim, hold your <strong>Golden Shovel</strong> and right-click one of the claim's corners. You can then move that corner to a new location.</p><p>You must have enough available Claim Blocks if you are making the claim larger.</p>"
-      },
-      {
-        "title": "Viewing Claims 👀",
-        "html": "<p>Hold a <strong>Stick</strong> and right-click the ground to inspect nearby claims and temporarily view their boundaries.</p><ul class='clean-list'><li>See whether land is already claimed.</li><li>Check where claim boundaries begin and end.</li><li>See who owns the claimed area.</li></ul>"
-      },
-      {
-        "title": "Claim Etiquette 🍓",
-        "html": "<p>Please give other players enough room to build and expand. Unless the owner has given you permission to build closer, try to settle at least <strong>50 blocks away from another player's claim</strong>.</p><p>Do not use claims to surround, block, trap, or intentionally interfere with another player or community area.</p>"
-      },
-      {
-        "title": "Need Help? 💡",
-        "html": "<p>If you're having trouble creating, resizing, or managing a claim, open a ticket with <strong>Starling</strong> and a member of the Starberry staff team can help.</p><div class='quote-card'>🌿 Claiming your land is one of the first things we recommend doing after finding a place to call home.</div>"
+        "title": "Protected 🌿",
+        "html": "<p>Your home is looked after.</p><div class='quote-card'>How the forest keeps it safe is still settling in.</div>"
       }
     ]
   },
@@ -131,11 +107,11 @@
     "category": "GETTING STARTED",
     "title": "⌨️ Commands",
     "eyebrow": "GETTING STARTED",
-    "intro": "A searchable list of useful player commands.",
+    "intro": "The useful words aren't written down yet.",
     "sections": [
       {
-        "title": "Coming Soon 🌱",
-        "html": "<p>A searchable list of useful player commands.</p><div class='quote-card'>This page is ready for your final Starberry information.</div>"
+        "title": "Still quiet 🌱",
+        "html": "<div class='quote-card'>Coming soon.</div>"
       }
     ]
   },
@@ -143,107 +119,131 @@
     "category": "GETTING STARTED",
     "title": "🌎 Server Information",
     "eyebrow": "GETTING STARTED",
-    "intro": "Technical and gameplay information about StarberrySMP.",
+    "intro": "A small SMP, built light.",
     "sections": [
       {
-        "title": "Coming Soon 🌱",
-        "html": "<p>Technical and gameplay information about StarberrySMP.</p><div class='quote-card'>This page is ready for your final Starberry information.</div>"
+        "title": "The short version 🍓",
+        "html": "<ul class='clean-list'><li><strong>Java and Bedrock</strong> can both join.</li><li><strong>Custom-built</strong> for a fast, uncluttered world.</li><li><strong>Grief protection</strong> looks after homes.</li><li><strong>Version:</strong> Coming Soon</li></ul><div class='quote-card'>🌱 The forest is still growing.</div>"
       }
     ]
   },
   "cosmetics": {
-    "category": "GETTING STARTED",
+    "category": "THE FOREST",
     "title": "✨ Cosmetics",
-    "eyebrow": "GETTING STARTED",
-    "intro": "Cosmetic-only features, tags, particles, glows, and supporter customization.",
+    "eyebrow": "THE FOREST",
+    "intro": "Pretty things are still hiding.",
     "sections": [
       {
-        "title": "Coming Soon 🌱",
-        "html": "<p>Cosmetic-only features, tags, particles, glows, and supporter customization.</p><div class='quote-card'>This page is ready for your final Starberry information.</div>"
+        "title": "In the leaves 🌿",
+        "html": "<div class='quote-card'>The forest hides secrets...</div>"
       }
     ]
   },
   "farming": {
-    "category": "GAMEPLAY",
+    "category": "THE FOREST",
     "title": "🌾 Farming",
-    "eyebrow": "GAMEPLAY",
-    "intro": "Farming mechanics, right-click harvest, crop progression, and related information.",
+    "eyebrow": "THE FOREST",
+    "intro": "Something is growing out of sight.",
     "sections": [
       {
-        "title": "Coming Soon 🌱",
-        "html": "<p>Farming mechanics, right-click harvest, crop progression, and related information.</p><div class='quote-card'>This page is ready for your final Starberry information.</div>"
+        "title": "Not yet 🌱",
+        "html": "<div class='quote-card'>The forest hides secrets...</div>"
       }
     ]
   },
   "mining": {
-    "category": "GAMEPLAY",
+    "category": "THE FOREST",
     "title": "⛏️ Mining",
-    "eyebrow": "GAMEPLAY",
-    "intro": "Mining progression, vein mining rules, Stardust, and milestones.",
+    "eyebrow": "THE FOREST",
+    "intro": "The deep places are still quiet.",
     "sections": [
       {
-        "title": "Coming Soon 🌱",
-        "html": "<p>Mining progression, vein mining rules, Stardust, and milestones.</p><div class='quote-card'>This page is ready for your final Starberry information.</div>"
+        "title": "Not yet 🌱",
+        "html": "<div class='quote-card'>The forest hides secrets...</div>"
       }
     ]
   },
   "foraging": {
-    "category": "GAMEPLAY",
+    "category": "THE FOREST",
     "title": "🍃 Foraging",
-    "eyebrow": "GAMEPLAY",
-    "intro": "Foraging progression, natural logs, treefeller rules, and milestones.",
+    "eyebrow": "THE FOREST",
+    "intro": "The woods are keeping a few things to themselves.",
     "sections": [
       {
-        "title": "Coming Soon 🌱",
-        "html": "<p>Foraging progression, natural logs, treefeller rules, and milestones.</p><div class='quote-card'>This page is ready for your final Starberry information.</div>"
+        "title": "Not yet 🌱",
+        "html": "<div class='quote-card'>The forest hides secrets...</div>"
       }
     ]
   },
   "fishing": {
-    "category": "GAMEPLAY",
+    "category": "THE FOREST",
     "title": "🎣 Fishing",
-    "eyebrow": "GAMEPLAY",
-    "intro": "Fishing progression, catches, rewards, and milestones.",
+    "eyebrow": "THE FOREST",
+    "intro": "The water knows more than it says.",
     "sections": [
       {
-        "title": "Coming Soon 🌱",
-        "html": "<p>Fishing progression, catches, rewards, and milestones.</p><div class='quote-card'>This page is ready for your final Starberry information.</div>"
+        "title": "Not yet 🌱",
+        "html": "<div class='quote-card'>The forest hides secrets...</div>"
+      }
+    ]
+  },
+  "skills": {
+    "category": "THE FOREST",
+    "title": "⭐ Skills",
+    "eyebrow": "THE FOREST",
+    "intro": "Not everything in the forest has a name yet.",
+    "sections": [
+      {
+        "title": "Still hidden 🌿",
+        "html": "<div class='quote-card'>The forest hides secrets...</div>"
+      }
+    ]
+  },
+  "economy": {
+    "category": "THE FOREST",
+    "title": "💰 Trade",
+    "eyebrow": "THE FOREST",
+    "intro": "Not every treasure has a price yet.",
+    "sections": [
+      {
+        "title": "Coming soon 🌱",
+        "html": "<div class='quote-card'>The forest hides secrets...</div>"
       }
     ]
   },
   "events": {
-    "category": "COMMUNITY",
+    "category": "THE FOREST",
     "title": "🎉 Events",
-    "eyebrow": "COMMUNITY",
-    "intro": "Recurring events, seasonal events, and how players participate.",
+    "eyebrow": "THE FOREST",
+    "intro": "The forest is planning something.",
     "sections": [
       {
-        "title": "Coming Soon 🌱",
-        "html": "<p>Recurring events, seasonal events, and how players participate.</p><div class='quote-card'>This page is ready for your final Starberry information.</div>"
+        "title": "Later ✨",
+        "html": "<div class='quote-card'>Coming soon.</div>"
       }
     ]
   },
   "supporter": {
-    "category": "COMMUNITY",
+    "category": "THE FOREST",
     "title": "💖 Supporter",
-    "eyebrow": "COMMUNITY",
-    "intro": "Supporter perks and community-focused benefits.",
+    "eyebrow": "THE FOREST",
+    "intro": "Some things are offered only to those who tend the forest.",
     "sections": [
       {
-        "title": "Coming Soon 🌱",
-        "html": "<p>Supporter perks and community-focused benefits.</p><div class='quote-card'>This page is ready for your final Starberry information.</div>"
+        "title": "Not yet 🌱",
+        "html": "<div class='quote-card'>Coming soon.</div>"
       }
     ]
   },
   "changelog": {
-    "category": "COMMUNITY",
+    "category": "THE FOREST",
     "title": "📢 Changelog",
-    "eyebrow": "COMMUNITY",
-    "intro": "Concise update notes so players can quickly see what changed.",
+    "eyebrow": "THE FOREST",
+    "intro": "Nothing to announce yet.",
     "sections": [
       {
-        "title": "Coming Soon 🌱",
-        "html": "<p>Concise update notes so players can quickly see what changed.</p><div class='quote-card'>This page is ready for your final Starberry information.</div>"
+        "title": "Still growing 🌱",
+        "html": "<div class='quote-card'>The forest is still growing.</div>"
       }
     ]
   }

@@ -59,25 +59,13 @@ data/
 └── pages.json
 ```
 
-### Crops
-Edit `data/crops.json`.
+### Starberry items
+Edit `data/crops.json` and `data/foods.json`.
 
-### Foods
-Edit `data/foods.json`.
+### Page copy
+Edit `data/pages.json` and `data/server.json`.
 
-### Cosmetics
-Edit `data/cosmetics.json`.
-
-### Bank / currency
-Edit `data/economy.json`.
-
-For example, changing:
-
-```json
-"output_amount": 100
-```
-
-will automatically update the displayed Diamond bank rate.
+Unreleased features should stay short teasers. Don't add level tables, perk lists, prices, or dates.
 
 ## Local testing
 
