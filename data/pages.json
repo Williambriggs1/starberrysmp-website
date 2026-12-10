@@ -119,7 +119,7 @@
     "sections": [
       {
         "title": "Starlite 🪙",
-        "html": "<p><span class='code-line'>/balance</span>, <span class='code-line'>/pay</span>, <span class='code-line'>/baltop</span>, and <span class='code-line'>/sell</span> belong to Starlite, the forest's currency.</p><a class='button' href='/starlite/'>Starlite</a>"
+        "html": "<p><span class='code-line'>/balance</span>, <span class='code-line'>/pay</span>, and <span class='code-line'>/baltop</span> belong to Starlite, the forest's currency. Crops and cooked dishes are sold through the produce boxes at spawn.</p><a class='button' href='/starlite/'>Starlite</a>"
       }
     ]
   },
@@ -418,8 +418,8 @@
         "html": "<p>You can spend Starlite in player shops. A quest can pay you in Starlite.</p><a class='button' href='/quests/'>Quests</a>"
       },
       {
-        "title": "Selling to the forest 🌾",
-        "html": "<p>Crops you grow and dishes you cook can be sold to the server with <span class='code-line'>/sell</span>. The forest names the worth when you sell.</p><div class='command-grid'><div class='command-card'><span class='command-code'>/sell</span><span class='command-description'>Sell crops and cooked dishes to the server for Starlite.</span></div></div><a class='button' href='/farming/'>Crops and farming</a> <a class='button' href='/cooking/'>Cooking</a>"
+        "title": "Produce boxes 📦",
+        "html": "<p>Produce boxes stand at spawn. Right-click a box to open it. You see only your own box, and only your own items.</p><p>Put in the crops and cooked dishes that can be sold. At sunrise, everything in the boxes is sold for Starlite. You are paid even if you are offline. Sleeping through the night counts as the day ending too.</p><p>A higher star rating is worth more when the box is sold.</p><a class='button' href='/farming/'>Crops and farming</a> <a class='button' href='/cooking/'>Cooking</a> <a class='button' href='/star-ratings/'>Star ratings</a>"
       }
     ]
   },
