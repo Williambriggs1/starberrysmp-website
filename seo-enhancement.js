@@ -11,10 +11,10 @@
     join: { title: "How to Join StarberrySMP | Java & Bedrock", description: "Java and Bedrock can both join StarberrySMP. Server addresses are coming soon." },
     "getting-started": { title: "Getting Started | StarberrySMP", description: "Spawn at the Starberry Tree and start playing. Java and Bedrock are both welcome." },
     claims: { title: "Homes | StarberrySMP", description: "Homes on StarberrySMP are protected from grief." },
-    commands: { title: "Commands | StarberrySMP", description: "Use /msg to send a private message on StarberrySMP, and /reply to answer the last one." },
+    commands: { title: "Commands | StarberrySMP", description: "Starlite commands on StarberrySMP: /balance, /pay, /baltop, and /sell." },
     "server-info": { title: "Server Information | StarberrySMP", description: "A small, lightweight Minecraft SMP for Java and Bedrock, with grief protection." },
     cosmetics: { title: "Cosmetics | StarberrySMP", description: hidden },
-    farming: { title: "Crops and Farming | StarberrySMP", description: "Hints for finding StarberrySMP crops, and how to grow them on farmland. Starberry keeps its own seeds." },
+    farming: { title: "Crops and Farming | StarberrySMP", description: "Riddles for the StarberrySMP garden crops, and how to grow them on farmland. Starberry keeps its own seeds." },
     mining: { title: "Mining | StarberrySMP", description: hidden },
     foraging: { title: "Foraging | StarberrySMP", description: hidden },
     fishing: { title: "Fishing | StarberrySMP", description: hidden },
@@ -25,14 +25,14 @@
     events: { title: "Events | StarberrySMP", description: "The forest is planning something." },
     supporter: { title: "Supporter | StarberrySMP", description: "Coming soon." },
     changelog: { title: "Changelog | StarberrySMP", description: "The forest is still growing." },
-    wiki: { title: "Guides | StarberrySMP", description: "Guides for crops, cooking, star ratings, the Pet Cage, Starfall, the Starberry Tree, quests, and private messages." },
+    wiki: { title: "Guides | StarberrySMP", description: "Guides for crops, cooking, star ratings, the Pet Cage, Starfall, the Starberry Tree, quests, and Starlite." },
     cooking: { title: "Cooking | StarberrySMP", description: "A wholesome cafe kitchen with a juicer, a cutting board used with a knife, and a cooking pot over a heat source." },
     "star-ratings": { title: "Star Ratings | StarberrySMP", description: "Food and crops on StarberrySMP can carry star ratings. The rating changes an item's value and its effects." },
     "pet-cage": { title: "Pet Cage | StarberrySMP", description: "Right-click your own tamed pet with an empty Pet Cage to carry it, then let it out where you can build." },
     starfall: { title: "Starfall | StarberrySMP", description: "At night, stars fall from the sky around spawn on StarberrySMP." },
     "starberry-tree": { title: "Starberry Tree | StarberrySMP", description: "The Starberry Tree stands at spawn and grows when players leave offerings at its altar." },
-    quests: { title: "Quests | StarberrySMP", description: "Quests on StarberrySMP ask you to follow their steps in the world." },
-    messages: { title: "Private Messages | StarberrySMP", description: "Use /msg to send a private message on StarberrySMP, and /reply to answer the last one." }
+    quests: { title: "Quests | StarberrySMP", description: "Quests on StarberrySMP ask you to follow their steps in the world. A quest can pay Starlite." },
+    starlite: { title: "Starlite | StarberrySMP", description: "Starlite is the StarberrySMP currency. Check it with /balance, pay a player with /pay, see the richest with /baltop, and sell crops and dishes with /sell." }
   };
 
   function setMeta(selector, attribute, value) {

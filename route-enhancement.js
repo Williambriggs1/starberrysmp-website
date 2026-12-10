@@ -18,7 +18,7 @@ const starberrySeoRoutes = {
   starfall: "/starfall/",
   "starberry-tree": "/starberry-tree/",
   quests: "/quests/",
-  messages: "/messages/",
+  starlite: "/starlite/",
   mining: "/mining/",
   foraging: "/foraging/",
   fishing: "/fishing/",

@@ -1,1 +1,1 @@
-// Private messages live on the commands page and the messages guide, both in data/pages.json.
+// Starlite commands are summarized here and explained on the Starlite guide. Both live in data/pages.json.

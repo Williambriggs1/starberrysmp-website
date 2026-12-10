@@ -214,7 +214,7 @@ function buildCropsPage() {
       },
       {
         title: "The wider garden 🌾",
-        html: `<p>Starberry is planted from Starberry Seeds. The other custom crops are planted as the crop itself. The crops guide has the growing steps, and hints for where each one might be found.</p><a class="button" href="/farming/">Crops and farming</a>`
+        html: `<p>Starberry is planted from Starberry Seeds. The other custom crops are planted as the crop itself. The crops guide has the growing steps, and a riddle for each crop.</p><a class="button" href="/farming/">Crops and farming</a>`
       }
     ]
   };

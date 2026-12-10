@@ -71,7 +71,7 @@
       },
       {
         "title": "Where are the guides? 📖",
-        "html": "<p>The guides explain crops, cooking, star ratings, the Pet Cage, Starfall, the Starberry Tree, quests, and private messages.</p><a class='button' href='/wiki/'>Open the guides</a>"
+        "html": "<p>The guides explain crops, cooking, star ratings, the Pet Cage, Starfall, the Starberry Tree, quests, and Starlite.</p><a class='button' href='/wiki/'>Open the guides</a>"
       },
       {
         "title": "When does it open? ✨",
@@ -115,11 +115,11 @@
     "category": "GETTING STARTED",
     "title": "⌨️ Commands",
     "eyebrow": "GETTING STARTED",
-    "intro": "A quiet word for one player.",
+    "intro": "The currency words are written down.",
     "sections": [
       {
-        "title": "Private messages ✉️",
-        "html": "<p>Use <span class='code-line'>/msg</span> to send a private message to another player. Use <span class='code-line'>/reply</span> to answer the last private message that came to you.</p><div class='command-grid'><div class='command-card'><span class='command-code'>/msg</span><span class='command-description'>Send a private message to another player.</span></div><div class='command-card'><span class='command-code'>/reply</span><span class='command-description'>Answer the last private message you received.</span></div></div><a class='button' href='/messages/'>Private messages guide</a>"
+        "title": "Starlite 🪙",
+        "html": "<p><span class='code-line'>/balance</span>, <span class='code-line'>/pay</span>, <span class='code-line'>/baltop</span>, and <span class='code-line'>/sell</span> belong to Starlite, the forest's currency.</p><a class='button' href='/starlite/'>Starlite</a>"
       }
     ]
   },
@@ -151,7 +151,7 @@
     "category": "GUIDES",
     "title": "🌾 Crops and Farming",
     "eyebrow": "GUIDES",
-    "intro": "Custom crops for the garden. A few hints for finding the first one, and how a field works after that.",
+    "intro": "Custom crops for the garden. Each one keeps a riddle, and a field works the same once you have it.",
     "sections": [
       {
         "title": "Growing a crop 🌱",
@@ -163,55 +163,55 @@
       },
       {
         "title": "Natural blocks only 🌿",
-        "html": "<p>Only naturally generated blocks can drop a crop. A block you placed will not.</p><div class='quote-card'>Try the places below. The forest is still settling what it gives up.</div>"
+        "html": "<p>Only naturally generated blocks can drop a crop. A block you placed will not.</p><div class='quote-card'>The garden speaks in riddles. The forest is still settling what it gives up.</div>"
       },
       {
         "title": "Strawberry 🍓",
-        "html": "<p>Try breaking short or tall grass in plains, meadows, flower forests, and sunflower plains.</p>"
+        "html": "<p>Where the sun has the whole sky, and flowers crowd the light, from a field of sun-faces to a wood dressed in blossoms. Look through the green at your ankles and the green at your waist.</p>"
       },
       {
         "title": "Blueberry 🫐",
-        "html": "<p>Try breaking ferns or short grass in taiga and old growth taiga.</p>"
+        "html": "<p>Cold country, where the evergreens grow old and tall. The answer is in the feathery shade and in the low carpet between the needles.</p>"
       },
       {
         "title": "Grape 🍇",
-        "html": "<p>Try breaking natural oak and birch leaves in forests, birch forests, and flower forests. Leaves that decay on their own are worth trying too.</p>"
+        "html": "<p>Ordinary trunks, pale peeling bark, and trees in blossom. It hangs in the crown, and it also comes loose when the crown lets go.</p>"
       },
       {
         "title": "Pineapple 🍍",
-        "html": "<p>Try breaking short grass or ferns in jungles.</p>"
+        "html": "<p>Under the hottest roof of green, stay on the ground. The low growth and the feathery shade at your feet are keeping it.</p>"
       },
       {
         "title": "Cucumber 🥒",
-        "html": "<p>Try breaking short grass in plains, meadows, and along rivers.</p>"
+        "html": "<p>Only the low green, where open country leans down to a moving bank. The water is the clue.</p>"
       },
       {
         "title": "Tomato 🍅",
-        "html": "<p>Try breaking short or tall grass in plains, savannas, and sunflower plains.</p>"
+        "html": "<p>Wide bright country, where the land goes gold, and a field of sun-faces. Both the low green and the taller green will do.</p>"
       },
       {
         "title": "Chili 🌶️",
-        "html": "<p>Try breaking dead bushes or short grass in savannas, badlands, and deserts.</p>"
+        "html": "<p>Thirsty land: painted rock, empty dunes, and scrub that dried where it stands. Search that dead scrub, and the thin green that refuses to leave.</p>"
       },
       {
         "title": "Corn 🌽",
-        "html": "<p>Try breaking tall grass in plains and savannas.</p>"
+        "html": "<p>Ignore anything ankle-high. Only the green that reaches your waist, once in the gentle open, and again where the trees thin out in the heat.</p>"
       },
       {
         "title": "Rice 🍚",
-        "html": "<p>Try breaking short grass or ferns in swamps, mangrove swamps, and rivers.</p>"
+        "html": "<p>Soggy shade, trees that stand on stilts, and the banks of slow water. Trust the low green and the feathery growth where your boots sink.</p>"
       },
       {
         "title": "Coffee ☕",
-        "html": "<p>Try breaking natural jungle leaves in jungles. Leaves that decay on their own are worth trying too.</p>"
+        "html": "<p>A generous secret of the hot green roof. Take it from the crown, and from what the crown drops on its own.</p>"
       },
       {
         "title": "Vanilla Bean 🌼",
-        "html": "<p>Try breaking natural jungle leaves in jungles, including leaves that decay on their own. It is a rare find.</p>"
+        "html": "<p>The same hot roof, in a rarer mood. The crown gives this one up seldom, even when it lets something fall.</p>"
       },
       {
         "title": "Ender Berry 🟣",
-        "html": "<p>Try breaking chorus plants in the End.</p>"
+        "html": "<p>Past the last gateway, the ground floats in a starless dark. The plants there climb in curls and finish in little fruits.</p>"
       }
     ]
   },
@@ -307,7 +307,7 @@
     "sections": [
       {
         "title": "Start here 🌿",
-        "html": "<div class='feature-grid'><div class='feature'><strong>🌾 Crops and farming</strong><span>Hints for where a crop might turn up, and how to grow it on farmland.</span><a class='button' href='/farming/'>Read the guide</a></div><div class='feature'><strong>🍳 Cooking</strong><span>The juicer, the cutting board, and the cooking pot.</span><a class='button' href='/cooking/'>Read the guide</a></div><div class='feature'><strong>⭐ Star ratings</strong><span>Stars can change a food or crop's value and its effects.</span><a class='button' href='/star-ratings/'>Read the guide</a></div><div class='feature'><strong>🐾 Pet Cage</strong><span>Carry your own tamed pet, and let it out somewhere else.</span><a class='button' href='/pet-cage/'>Read the guide</a></div><div class='feature'><strong>✨ Starfall</strong><span>Stars fall at night around spawn.</span><a class='button' href='/starfall/'>Read the guide</a></div><div class='feature'><strong>🌳 Starberry Tree</strong><span>A shared tree at spawn that grows with offerings.</span><a class='button' href='/starberry-tree/'>Read the guide</a></div><div class='feature'><strong>🧭 Quests</strong><span>Work the forest offers you to take on.</span><a class='button' href='/quests/'>Read the guide</a></div><div class='feature'><strong>✉️ Private messages</strong><span>A quiet word with /msg and /reply.</span><a class='button' href='/messages/'>Read the guide</a></div></div>"
+        "html": "<div class='feature-grid'><div class='feature'><strong>🌾 Crops and farming</strong><span>A riddle for each crop, and how a field grows once you have one.</span><a class='button' href='/farming/'>Read the guide</a></div><div class='feature'><strong>🍳 Cooking</strong><span>The juicer, the cutting board, and the cooking pot.</span><a class='button' href='/cooking/'>Read the guide</a></div><div class='feature'><strong>⭐ Star ratings</strong><span>Stars can change a food or crop's value and its effects.</span><a class='button' href='/star-ratings/'>Read the guide</a></div><div class='feature'><strong>🐾 Pet Cage</strong><span>Carry your own tamed pet, and let it out somewhere else.</span><a class='button' href='/pet-cage/'>Read the guide</a></div><div class='feature'><strong>✨ Starfall</strong><span>Stars fall at night around spawn.</span><a class='button' href='/starfall/'>Read the guide</a></div><div class='feature'><strong>🌳 Starberry Tree</strong><span>A shared tree at spawn that grows with offerings.</span><a class='button' href='/starberry-tree/'>Read the guide</a></div><div class='feature'><strong>🧭 Quests</strong><span>Work the forest offers you to take on.</span><a class='button' href='/quests/'>Read the guide</a></div><div class='feature'><strong>🪙 Starlite</strong><span>The forest's currency. Check it, pay with it, and earn it.</span><a class='button' href='/starlite/'>Read the guide</a></div></div>"
       }
     ]
   },
@@ -387,19 +387,39 @@
     "sections": [
       {
         "title": "In the world 🌲",
-        "html": "<p>Accept a quest and follow what it asks of you. Each quest gives you its own steps in the world.</p>"
+        "html": "<p>Accept a quest and follow what it asks of you. Each quest gives you its own steps in the world. A quest can pay you in Starlite.</p><a class='button' href='/starlite/'>Starlite</a>"
       }
     ]
   },
-  "messages": {
+  "starlite": {
     "category": "GUIDES",
-    "title": "✉️ Private Messages",
+    "title": "🪙 Starlite",
     "eyebrow": "GUIDES",
-    "intro": "A quiet word to one player.",
+    "intro": "The currency of the forest.",
     "sections": [
       {
-        "title": "Msg and reply ✉️",
-        "html": "<p>Use <span class='code-line'>/msg</span> to send a private message to another player. Use <span class='code-line'>/reply</span> to answer the last private message that came to you.</p><div class='command-grid'><div class='command-card'><span class='command-code'>/msg</span><span class='command-description'>Send a private message to another player.</span></div><div class='command-card'><span class='command-code'>/reply</span><span class='command-description'>Answer the last private message you received.</span></div></div>"
+        "title": "What it is 🪙",
+        "html": "<p>Starlite is the server's currency. You carry it, spend it with other players, and earn more by the work you do.</p>"
+      },
+      {
+        "title": "Your balance ✨",
+        "html": "<p>Use <span class='code-line'>/balance</span> to see how much Starlite you are holding.</p><div class='command-grid'><div class='command-card'><span class='command-code'>/balance</span><span class='command-description'>See how much Starlite you have.</span></div></div>"
+      },
+      {
+        "title": "The richest list 🌟",
+        "html": "<p><span class='code-line'>/baltop</span> lists the players holding the most Starlite.</p><div class='command-grid'><div class='command-card'><span class='command-code'>/baltop</span><span class='command-description'>See which players are holding the most Starlite.</span></div></div>"
+      },
+      {
+        "title": "Paying a player 🤝",
+        "html": "<p>Use <span class='code-line'>/pay</span> to give some of your Starlite to another player.</p><div class='command-grid'><div class='command-card'><span class='command-code'>/pay</span><span class='command-description'>Give Starlite to another player.</span></div></div>"
+      },
+      {
+        "title": "Shops and quests 🏪",
+        "html": "<p>You can spend Starlite in player shops. A quest can pay you in Starlite.</p><a class='button' href='/quests/'>Quests</a>"
+      },
+      {
+        "title": "Selling to the forest 🌾",
+        "html": "<p>Crops you grow and dishes you cook can be sold to the server with <span class='code-line'>/sell</span>. The forest names the worth when you sell.</p><div class='command-grid'><div class='command-card'><span class='command-code'>/sell</span><span class='command-description'>Sell crops and cooked dishes to the server for Starlite.</span></div></div><a class='button' href='/farming/'>Crops and farming</a> <a class='button' href='/cooking/'>Cooking</a>"
       }
     ]
   },
