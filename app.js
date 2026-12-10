@@ -140,12 +140,8 @@ function itemMedia(item) {
 
 function buildWelcomePage() {
   const s = state.server;
-  const items = [...state.crops, ...state.foods];
-  const starberry = state.crops.find(crop => crop.id === "starberry") || items[0];
-  const names = items.map(item => item.name);
-  const nameList = names.length < 2
-    ? names.join("")
-    : `${names.slice(0, -1).join(", ")}, and ${names[names.length - 1]}`;
+  const starberry = state.crops.find(crop => crop.id === "starberry");
+  const forestLore = "Long ago, a star fell through the canopy and touched the forest floor. Where it landed, the first starberry sprouted, pink and sweet, carrying a little of that starlight. Since then the forest has grown quietly around it. Berries ripen under the leaves, stars still fall on some nights, and the great tree at spawn grows taller with every gift left at its altar. Now the forest is waiting for someone to wander in, plant a garden, and see what else it has been keeping.";
 
   return {
     category: "THE FOREST",
@@ -163,7 +159,9 @@ function buildWelcomePage() {
       },
       {
         title: "From the forest 🍓",
-        html: starberry ? `<article class="catalog-card">${itemMedia(starberry)}<div class="catalog-details"><span class="item-tag">STARBERRY</span><h3>${starberry.name}</h3><p>${nameList}.</p><div class="quote-card">${starberry.lore || ""}</div></div></article>` : ""
+        html: starberry
+          ? `<article class="catalog-card">${itemMedia(starberry)}<div class="catalog-details"><p>${forestLore}</p></div></article>`
+          : `<div class="quote-card">${forestLore}</div>`
       },
       {
         title: "Find the forest 🌱",
