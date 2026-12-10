@@ -67,7 +67,11 @@
       },
       {
         "title": "What is the Starberry Tree? 🌳",
-        "html": "<p>A shared tree at spawn. Offerings at its altar help it grow, and everyone shares in what it unlocks.</p>"
+        "html": "<p>A shared tree at spawn. Offerings at its altar help it grow, and everyone shares in what it unlocks.</p><a class='button' href='/starberry-tree/'>Starberry Tree</a>"
+      },
+      {
+        "title": "Where are the guides? 📖",
+        "html": "<p>The guides explain crops, cooking, star ratings, the Pet Cage, Starfall, the Starberry Tree, quests, and private messages.</p><a class='button' href='/wiki/'>Open the guides</a>"
       },
       {
         "title": "When does it open? ✨",
@@ -88,6 +92,10 @@
       {
         "title": "Your home 🏡",
         "html": "<p>Homes are protected from grief. Give neighbors room to build.</p>"
+      },
+      {
+        "title": "Your pets 🐾",
+        "html": "<p>A Pet Cage can carry your own tamed pet with you, and let it out somewhere else.</p><a class='button' href='/pet-cage/'>Pet Cage</a>"
       }
     ]
   },
@@ -107,11 +115,11 @@
     "category": "GETTING STARTED",
     "title": "⌨️ Commands",
     "eyebrow": "GETTING STARTED",
-    "intro": "The useful words aren't written down yet.",
+    "intro": "A quiet word for one player.",
     "sections": [
       {
-        "title": "Still quiet 🌱",
-        "html": "<div class='quote-card'>Coming soon.</div>"
+        "title": "Private messages ✉️",
+        "html": "<p>Use <span class='code-line'>/msg</span> to send a private message to another player. Use <span class='code-line'>/reply</span> to answer the last private message that came to you.</p><div class='command-grid'><div class='command-card'><span class='command-code'>/msg</span><span class='command-description'>Send a private message to another player.</span></div><div class='command-card'><span class='command-code'>/reply</span><span class='command-description'>Answer the last private message you received.</span></div></div><a class='button' href='/messages/'>Private messages guide</a>"
       }
     ]
   },
@@ -140,14 +148,70 @@
     ]
   },
   "farming": {
-    "category": "THE FOREST",
-    "title": "🌾 Farming",
-    "eyebrow": "THE FOREST",
-    "intro": "Something is growing out of sight.",
+    "category": "GUIDES",
+    "title": "🌾 Crops and Farming",
+    "eyebrow": "GUIDES",
+    "intro": "Custom crops for the garden. A few hints for finding the first one, and how a field works after that.",
     "sections": [
       {
-        "title": "Not yet 🌱",
-        "html": "<div class='quote-card'>The forest hides secrets...</div>"
+        "title": "Growing a crop 🌱",
+        "html": "<p>Plant the crop on farmland. It grows through stages, and bone meal can help it along. Harvesting a ripe crop gives you crops back, so once you find one you can keep farming it. A harvested crop can also come with a star rating.</p><a class='button' href='/star-ratings/'>Star ratings</a>"
+      },
+      {
+        "title": "Starberry seeds 🍓",
+        "html": "<p>Strawberry, blueberry, and the other custom crops are planted as the crop itself. There is no separate seed item for them. Starberry is the exception. It keeps its own Starberry Seeds, and those seeds are what you plant.</p><a class='button' href='/crops/'>Starberry</a>"
+      },
+      {
+        "title": "Natural blocks only 🌿",
+        "html": "<p>Only naturally generated blocks can drop a crop. A block you placed will not.</p><div class='quote-card'>Try the places below. The forest is still settling what it gives up.</div>"
+      },
+      {
+        "title": "Strawberry 🍓",
+        "html": "<p>Try breaking short or tall grass in plains, meadows, flower forests, and sunflower plains.</p>"
+      },
+      {
+        "title": "Blueberry 🫐",
+        "html": "<p>Try breaking ferns or short grass in taiga and old growth taiga.</p>"
+      },
+      {
+        "title": "Grape 🍇",
+        "html": "<p>Try breaking natural oak and birch leaves in forests, birch forests, and flower forests. Leaves that decay on their own are worth trying too.</p>"
+      },
+      {
+        "title": "Pineapple 🍍",
+        "html": "<p>Try breaking short grass or ferns in jungles.</p>"
+      },
+      {
+        "title": "Cucumber 🥒",
+        "html": "<p>Try breaking short grass in plains, meadows, and along rivers.</p>"
+      },
+      {
+        "title": "Tomato 🍅",
+        "html": "<p>Try breaking short or tall grass in plains, savannas, and sunflower plains.</p>"
+      },
+      {
+        "title": "Chili 🌶️",
+        "html": "<p>Try breaking dead bushes or short grass in savannas, badlands, and deserts.</p>"
+      },
+      {
+        "title": "Corn 🌽",
+        "html": "<p>Try breaking tall grass in plains and savannas.</p>"
+      },
+      {
+        "title": "Rice 🍚",
+        "html": "<p>Try breaking short grass or ferns in swamps, mangrove swamps, and rivers.</p>"
+      },
+      {
+        "title": "Coffee ☕",
+        "html": "<p>Try breaking natural jungle leaves in jungles. Leaves that decay on their own are worth trying too.</p>"
+      },
+      {
+        "title": "Vanilla Bean 🌼",
+        "html": "<p>Try breaking natural jungle leaves in jungles, including leaves that decay on their own. It is a rare find.</p>"
+      },
+      {
+        "title": "Ender Berry 🟣",
+        "html": "<p>Try breaking chorus plants in the End.</p>"
       }
     ]
   },
@@ -232,6 +296,110 @@
       {
         "title": "Not yet 🌱",
         "html": "<div class='quote-card'>Coming soon.</div>"
+      }
+    ]
+  },
+  "wiki": {
+    "category": "GUIDES",
+    "title": "📖 Guides",
+    "eyebrow": "GUIDES",
+    "intro": "How the forest works, one guide at a time.",
+    "sections": [
+      {
+        "title": "Start here 🌿",
+        "html": "<div class='feature-grid'><div class='feature'><strong>🌾 Crops and farming</strong><span>Hints for where a crop might turn up, and how to grow it on farmland.</span><a class='button' href='/farming/'>Read the guide</a></div><div class='feature'><strong>🍳 Cooking</strong><span>The juicer, the cutting board, and the cooking pot.</span><a class='button' href='/cooking/'>Read the guide</a></div><div class='feature'><strong>⭐ Star ratings</strong><span>Stars can change a food or crop's value and its effects.</span><a class='button' href='/star-ratings/'>Read the guide</a></div><div class='feature'><strong>🐾 Pet Cage</strong><span>Carry your own tamed pet, and let it out somewhere else.</span><a class='button' href='/pet-cage/'>Read the guide</a></div><div class='feature'><strong>✨ Starfall</strong><span>Stars fall at night around spawn.</span><a class='button' href='/starfall/'>Read the guide</a></div><div class='feature'><strong>🌳 Starberry Tree</strong><span>A shared tree at spawn that grows with offerings.</span><a class='button' href='/starberry-tree/'>Read the guide</a></div><div class='feature'><strong>🧭 Quests</strong><span>Work the forest offers you to take on.</span><a class='button' href='/quests/'>Read the guide</a></div><div class='feature'><strong>✉️ Private messages</strong><span>A quiet word with /msg and /reply.</span><a class='button' href='/messages/'>Read the guide</a></div></div>"
+      }
+    ]
+  },
+  "cooking": {
+    "category": "GUIDES",
+    "title": "🍳 Cooking",
+    "eyebrow": "GUIDES",
+    "intro": "A wholesome little cafe. The kitchen has three stations, and the dishes are yours to learn.",
+    "sections": [
+      {
+        "title": "The stations 🥣",
+        "html": "<div class='feature-grid'><div class='feature'><strong>🧃 Juicer</strong><span>Presses juice.</span></div><div class='feature'><strong>🔪 Cutting board</strong><span>Used with a knife, for preparing food before it is cooked.</span></div><div class='feature'><strong>🍲 Cooking pot</strong><span>Set over a heat source, for cooking the dish.</span></div></div>"
+      },
+      {
+        "title": "Preparing a dish ✨",
+        "html": "<p>You prepare food at the stations and cook it into dishes. Crops from the garden can be used, and so can vanilla foods. The pairings are left for you to discover at the station.</p><p>Food you cook can carry a star rating.</p><a class='button' href='/star-ratings/'>Star ratings</a> <a class='button' href='/farming/'>Crops and farming</a>"
+      }
+    ]
+  },
+  "star-ratings": {
+    "category": "GUIDES",
+    "title": "⭐ Star Ratings",
+    "eyebrow": "GUIDES",
+    "intro": "Food and crops can come with stars. The stars change the item.",
+    "sections": [
+      {
+        "title": "Stars on food and crops ⭐",
+        "html": "<p>Food and crops can come with a star rating. A harvested crop can come back with one. A dish from the kitchen can carry one too.</p><p>The rating changes the item's value and its effects.</p><div class='quote-card'>What each star does is part of playing.</div><a class='button' href='/farming/'>Crops and farming</a> <a class='button' href='/cooking/'>Cooking</a>"
+      }
+    ]
+  },
+  "pet-cage": {
+    "category": "GUIDES",
+    "title": "🐾 Pet Cage",
+    "eyebrow": "GUIDES",
+    "intro": "Carry your own tamed pet as an item, and let it out somewhere else.",
+    "sections": [
+      {
+        "title": "Into the cage 🐾",
+        "html": "<p>Right-click your own tamed pet with an empty Pet Cage. The pet goes into the cage, and you can carry it with you.</p>"
+      },
+      {
+        "title": "Letting a pet out 🏡",
+        "html": "<p>Right-click a block where you can build to let the pet out. The cage is used up when the pet comes out.</p>"
+      }
+    ]
+  },
+  "starfall": {
+    "category": "GUIDES",
+    "title": "✨ Starfall",
+    "eyebrow": "GUIDES",
+    "intro": "At night, the sky around spawn lets a few stars fall.",
+    "sections": [
+      {
+        "title": "Around spawn ✨",
+        "html": "<p>At night, stars fall from the sky around spawn, near players.</p><div class='quote-card'>The forest hides secrets...</div>"
+      }
+    ]
+  },
+  "starberry-tree": {
+    "category": "GUIDES",
+    "title": "🌳 Starberry Tree",
+    "eyebrow": "GUIDES",
+    "intro": "A shared tree at spawn. It grows when the forest feeds it.",
+    "sections": [
+      {
+        "title": "The altar 🌳",
+        "html": "<p>The Starberry Tree stands at spawn. Leave offerings at its altar and the tree grows. As it rises, everyone shares in what it unlocks.</p><div class='quote-card'><strong>What those gifts become is part of the fun.</strong></div>"
+      }
+    ]
+  },
+  "quests": {
+    "category": "GUIDES",
+    "title": "🧭 Quests",
+    "eyebrow": "GUIDES",
+    "intro": "The forest has quests for players who want them.",
+    "sections": [
+      {
+        "title": "In the world 🌲",
+        "html": "<p>Accept a quest and follow what it asks of you. Each quest gives you its own steps in the world.</p>"
+      }
+    ]
+  },
+  "messages": {
+    "category": "GUIDES",
+    "title": "✉️ Private Messages",
+    "eyebrow": "GUIDES",
+    "intro": "A quiet word to one player.",
+    "sections": [
+      {
+        "title": "Msg and reply ✉️",
+        "html": "<p>Use <span class='code-line'>/msg</span> to send a private message to another player. Use <span class='code-line'>/reply</span> to answer the last private message that came to you.</p><div class='command-grid'><div class='command-card'><span class='command-code'>/msg</span><span class='command-description'>Send a private message to another player.</span></div><div class='command-card'><span class='command-code'>/reply</span><span class='command-description'>Answer the last private message you received.</span></div></div>"
       }
     ]
   },

@@ -68,7 +68,7 @@ function setupSearch() {
       results.innerHTML = `
         <div class="search-empty-state">
           <span>✦</span>
-          <div><strong>Search the forest</strong><small>Try “rules”, “join”, “starberry”, or “bedrock”.</small></div>
+          <div><strong>Search the forest</strong><small>Try “rules”, “crops”, “cooking”, or “starberry”.</small></div>
         </div>`;
       results.hidden = false;
       return;
