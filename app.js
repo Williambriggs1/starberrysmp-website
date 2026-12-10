@@ -159,7 +159,7 @@ function buildWelcomePage() {
       },
       {
         title: "In the leaves ✨",
-        html: `<div class="feature-grid"><div class="feature"><strong>✨ Starfall</strong><span>The night sky is still keeping this. The forest hides secrets...</span></div><div class="feature"><strong>🍃 Built light</strong><span>${s.about}</span></div><div class="feature"><strong>📖 Guides</strong><span>Crops, cooking, pets, and the rest of what the forest has written down.</span><a class="button" href="/wiki/">Open the guides</a></div></div>`
+        html: `<div class="feature-grid"><div class="feature"><strong>✨ Starfall</strong><span>At night, stars fall around spawn. The forest hides secrets...</span></div><div class="feature"><strong>🍃 Built light</strong><span>${s.about}</span></div><div class="feature"><strong>📖 Guides</strong><span>Crops, cooking, pets, and the rest of what the forest has written down.</span><a class="button" href="/wiki/">Open the guides</a></div></div>`
       },
       {
         title: "From the forest 🍓",

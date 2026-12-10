@@ -327,7 +327,7 @@
     "sections": [
       {
         "title": "Start here 🌿",
-        "html": "<div class='feature-grid'><div class='feature'><strong>🌾 Crops and farming</strong><span>A riddle for each crop, and how a field grows through four stages once you have one.</span><a class='button' href='/farming/'>Read the guide</a></div><div class='feature'><strong>🍳 Cooking</strong><span>The juicer, the cutting board, the cooking pot, and cups for hot drinks.</span><a class='button' href='/cooking/'>Read the guide</a></div><div class='feature'><strong>⭐ Star ratings</strong><span>1 star is a little weaker and shows no badge. 2 stars is normal. 3 stars is better.</span><a class='button' href='/star-ratings/'>Read the guide</a></div><div class='feature'><strong>🐾 Pet Cage</strong><span>Carry your own tamed pet, and let it out somewhere else.</span><a class='button' href='/pet-cage/'>Read the guide</a></div><div class='feature'><strong>✨ Starfall</strong><span>The night sky is still keeping this.</span><a class='button' href='/starfall/'>Read the guide</a></div><div class='feature'><strong>🌳 Starberry Tree</strong><span>A shared tree at spawn that grows with offerings.</span><a class='button' href='/starberry-tree/'>Read the guide</a></div><div class='feature'><strong>🧭 Quests</strong><span>Quest lines, and a goal the whole server shares.</span><a class='button' href='/quests/'>Read the guide</a></div><div class='feature'><strong>🪙 Starlite</strong><span>The forest's currency. Check it, pay with it, and earn it at the Produce Sale Boxes.</span><a class='button' href='/starlite/'>Read the guide</a></div></div>"
+        "html": "<div class='feature-grid'><div class='feature'><strong>🌾 Crops and farming</strong><span>A riddle for each crop, and how a field grows through four stages once you have one.</span><a class='button' href='/farming/'>Read the guide</a></div><div class='feature'><strong>🍳 Cooking</strong><span>The juicer, the cutting board, the cooking pot, and cups for hot drinks.</span><a class='button' href='/cooking/'>Read the guide</a></div><div class='feature'><strong>⭐ Star ratings</strong><span>1 star is a little weaker and shows no badge. 2 stars is normal. 3 stars is better.</span><a class='button' href='/star-ratings/'>Read the guide</a></div><div class='feature'><strong>🐾 Pet Cage</strong><span>Carry your own tamed pet, and let it out somewhere else.</span><a class='button' href='/pet-cage/'>Read the guide</a></div><div class='feature'><strong>✨ Starfall</strong><span>Stars fall at night around spawn.</span><a class='button' href='/starfall/'>Read the guide</a></div><div class='feature'><strong>🌳 Starberry Tree</strong><span>A shared tree at spawn that grows with offerings.</span><a class='button' href='/starberry-tree/'>Read the guide</a></div><div class='feature'><strong>🧭 Quests</strong><span>Quest lines, and a goal the whole server shares.</span><a class='button' href='/quests/'>Read the guide</a></div><div class='feature'><strong>🪙 Starlite</strong><span>The forest's currency. Check it, pay with it, and earn it at the Produce Sale Boxes.</span><a class='button' href='/starlite/'>Read the guide</a></div></div>"
       }
     ]
   },
@@ -415,11 +415,11 @@
     "category": "GUIDES",
     "title": "✨ Starfall",
     "eyebrow": "GUIDES",
-    "intro": "The night sky around spawn is still keeping this.",
+    "intro": "At night, the sky around spawn lets a few stars fall.",
     "sections": [
       {
-        "title": "Still in the sky ✨",
-        "html": "<div class='quote-card'>The forest hides secrets...</div>"
+        "title": "Around spawn ✨",
+        "html": "<p>At night, stars fall from the sky around spawn, near players.</p><div class='quote-card'>The forest hides secrets...</div>"
       }
     ]
   },

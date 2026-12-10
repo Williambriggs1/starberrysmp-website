@@ -29,7 +29,7 @@
     cooking: { title: "Cooking | StarberrySMP", description: "A wholesome cafe kitchen with a juicer, a cutting board, and a cooking pot on a lit campfire. Hot drinks use a cup, and coffee beans are roasted in a Smoker." },
     "star-ratings": { title: "Star Ratings | StarberrySMP", description: "Stars are stored on the item. 1 star is a little weaker and shows no badge, 2 stars is normal, and 3 stars is better. A dish takes the lowest ingredient star." },
     "pet-cage": { title: "Pet Cage | StarberrySMP", description: "Right-click your own tamed pet with an empty Pet Cage to carry it, then let it out where you can build." },
-    starfall: { title: "Starfall | StarberrySMP", description: "Starfall is still being kept. The forest hides secrets..." },
+    starfall: { title: "Starfall | StarberrySMP", description: "At night, stars fall from the sky around spawn on StarberrySMP." },
     "starberry-tree": { title: "Starberry Tree | StarberrySMP", description: "The Starberry Tree stands at spawn and grows when players leave offerings at its altar." },
     quests: { title: "Quests | StarberrySMP", description: "Open /quests for quest lines and a shared community goal. A step can pay Starlite, and the Farmer line can reward a Pet Cage." },
     starlite: { title: "Starlite | StarberrySMP", description: "Starlite is the StarberrySMP currency. Check it with /balance, pay with /pay, see the richest with /baltop, and use the Produce Sale Boxes at spawn. A hologram counts down to the next sale." }
