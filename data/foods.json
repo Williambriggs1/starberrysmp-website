@@ -7,5 +7,19 @@
     "lore": "Baked with berries that carry a little starlight.",
     "type": "Food",
     "main_ingredient": "Starberry"
+  },
+  {
+    "id": "cup",
+    "name": "Cup",
+    "icon": "☕",
+    "description": "A cream mug with a pink band and a tiny star flower. Hot drinks from the Cooking Pot are made in it, and the cup is used up.",
+    "lore": "Five clay balls make two cups.",
+    "type": "Container",
+    "main_ingredient": "Clay ball",
+    "media": {
+      "type": "png",
+      "src": "previews/cup.png",
+      "fallback_icon": "☕"
+    }
   }
 ]

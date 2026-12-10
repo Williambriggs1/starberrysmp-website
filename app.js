@@ -214,7 +214,7 @@ function buildCropsPage() {
       },
       {
         title: "The wider garden 🌾",
-        html: `<p>Starberry is planted from Starberry Seeds. The other custom crops are planted as the crop itself. The crops guide has the growing steps, and a riddle for each crop.</p><a class="button" href="/farming/">Crops and farming</a>`
+        html: `<p>Starberry has its own Starberry Seeds, and those seeds cannot be planted yet. The other custom crops are planted as the crop itself, and each one grows through four stages. The crops guide has the riddles, and how a field works once you have a crop.</p><a class="button" href="/farming/">Crops and farming</a>`
       }
     ]
   };
@@ -224,12 +224,12 @@ function buildFoodPage() {
   return {
     category: "THE FOREST",
     eyebrow: "The Starberry Forest",
-    title: "🥧 Starberry Pie",
-    intro: "A forest favorite.",
+    title: "🥧 From the Kitchen",
+    intro: "A forest favorite, and the mug the cafe pours into.",
     sections: [
       {
         title: "The cafe kitchen 🍳",
-        html: `<p>Dishes are prepared at a juicer, a cutting board used with a knife, and a cooking pot over a heat source. Food can also carry a star rating, which changes its value and its effects.</p><a class="button" href="/cooking/">Cooking</a> <a class="button" href="/star-ratings/">Star ratings</a>`
+        html: `<p>Dishes are prepared at a juicer, a cutting board used with a Starberry Knife, and a cooking pot set on a lit campfire. Hot drinks need a Cup, and the cup is used up. Finished foods from the juicer and the cooking pot can be set out as decoration and are still edible.</p><p>Stars are stored on the item. 1 star is a little weaker and shows no badge, 2 stars is normal, and 3 stars is better. A dish takes the lowest star of its ingredients.</p><a class="button" href="/cooking/">Cooking</a> <a class="button" href="/star-ratings/">Star ratings</a>`
       },
       {
         title: "From the kitchen ✨",

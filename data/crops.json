@@ -22,7 +22,7 @@
     "id": "starberry-seeds",
     "name": "Starberry Seeds",
     "icon": "🌱",
-    "description": "Starberry is planted from its own seeds.",
-    "lore": "Plant them, and wait."
+    "description": "Starberry's own seeds. They cannot be planted yet.",
+    "lore": "Tiny seeds that shimmer faintly. Offer them to the Starberry Tree."
   }
 ]

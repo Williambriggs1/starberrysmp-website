@@ -26,7 +26,7 @@ function parseCommand(content, prefix) {
     case "crop":
       return query ? { type: "crop", item: query, label: query } : { error: `Usage: ${prefix}crop <starberry|golden starberry|starberry seeds>` };
     case "food":
-      return query ? { type: "food", item: query, label: query } : { error: `Usage: ${prefix}food <starberry pie>` };
+      return query ? { type: "food", item: query, label: query } : { error: `Usage: ${prefix}food <starberry pie|cup>` };
     case "help":
     case "starberry":
       return { help: true };
@@ -63,7 +63,7 @@ function helpText(prefix) {
     `\`${prefix}rule <name>\` — server rule`,
     `\`${prefix}join\` — Java & Bedrock join info`,
     `\`${prefix}crop <name>\` — Starberry, Golden Starberry, or Starberry Seeds`,
-    `\`${prefix}food <name>\` — Starberry Pie`
+    `\`${prefix}food <name>\` — Starberry Pie or Cup`
   ].join("\n");
 }
 
