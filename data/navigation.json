@@ -16,6 +16,20 @@
         {"id":"getting-started","icon":"🏡","label":"Getting Started"},
         {"id":"server-info","icon":"🌎","label":"Server Information"}
       ]
+    },
+    {
+      "title": "GUIDES",
+      "pages": [
+        {"id":"wiki","icon":"📖","label":"Guides"},
+        {"id":"farming","icon":"🌾","label":"Crops & Farming"},
+        {"id":"cooking","icon":"🍳","label":"Cooking"},
+        {"id":"star-ratings","icon":"⭐","label":"Star Ratings"},
+        {"id":"pet-cage","icon":"🐾","label":"Pet Cage"},
+        {"id":"starfall","icon":"✨","label":"Starfall"},
+        {"id":"starberry-tree","icon":"🌳","label":"Starberry Tree"},
+        {"id":"quests","icon":"🧭","label":"Quests"},
+        {"id":"messages","icon":"✉️","label":"Private Messages"}
+      ]
     }
   ]
 }

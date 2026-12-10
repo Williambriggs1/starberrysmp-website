@@ -432,8 +432,13 @@ kbd {
 }
 
 .feature span {
+  display: block;
   color: #aebbae;
   font-size: 14px;
+}
+
+.feature .button {
+  margin-top: 12px;
 }
 
 .clean-list {

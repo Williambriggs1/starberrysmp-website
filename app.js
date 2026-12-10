@@ -155,11 +155,11 @@ function buildWelcomePage() {
     sections: [
       {
         title: "The Starberry Tree 🌳",
-        html: `<p>At spawn, the Starberry Tree grows when players leave offerings at its altar. As it rises, the whole forest shares in what it unlocks.</p><div class="quote-card"><strong>What those gifts become is part of the fun.</strong></div>`
+        html: `<p>At spawn, the Starberry Tree grows when players leave offerings at its altar. As it rises, the whole forest shares in what it unlocks.</p><a class="button" href="/starberry-tree/">Starberry Tree</a><div class="quote-card"><strong>What those gifts become is part of the fun.</strong></div>`
       },
       {
         title: "In the leaves ✨",
-        html: `<div class="feature-grid"><div class="feature"><strong>✨ Starfall</strong><span>Stars fall from the sky near players. The forest hides secrets...</span></div><div class="feature"><strong>🍃 Built light</strong><span>${s.about}</span></div></div>`
+        html: `<div class="feature-grid"><div class="feature"><strong>✨ Starfall</strong><span>At night, stars fall around spawn. The forest hides secrets...</span></div><div class="feature"><strong>🍃 Built light</strong><span>${s.about}</span></div><div class="feature"><strong>📖 Guides</strong><span>Crops, cooking, pets, and the rest of what the forest has written down.</span><a class="button" href="/wiki/">Open the guides</a></div></div>`
       },
       {
         title: "From the forest 🍓",
@@ -207,10 +207,16 @@ function buildCropsPage() {
     eyebrow: "The Starberry Forest",
     title: "🍓 Starberry",
     intro: "A few fruits of the forest.",
-    sections: [{
-      title: "In the garden 🌿",
-      html: state.crops.map(crop => catalogCard(crop, "STARBERRY")).join("")
-    }]
+    sections: [
+      {
+        title: "In the garden 🌿",
+        html: state.crops.map(crop => catalogCard(crop, "STARBERRY")).join("")
+      },
+      {
+        title: "The wider garden 🌾",
+        html: `<p>Starberry is planted from Starberry Seeds. The other custom crops are planted as the crop itself. The crops guide has the growing steps, and hints for where each one might be found.</p><a class="button" href="/farming/">Crops and farming</a>`
+      }
+    ]
   };
 }
 
@@ -220,10 +226,16 @@ function buildFoodPage() {
     eyebrow: "The Starberry Forest",
     title: "🥧 Starberry Pie",
     intro: "A forest favorite.",
-    sections: [{
-      title: "From the kitchen ✨",
-      html: state.foods.map(food => catalogCard(food, "STARBERRY")).join("") || `<div class="quote-card">The forest hides secrets...</div>`
-    }]
+    sections: [
+      {
+        title: "The cafe kitchen 🍳",
+        html: `<p>Dishes are prepared at a juicer, a cutting board used with a knife, and a cooking pot over a heat source. Food can also carry a star rating, which changes its value and its effects.</p><a class="button" href="/cooking/">Cooking</a> <a class="button" href="/star-ratings/">Star ratings</a>`
+      },
+      {
+        title: "From the kitchen ✨",
+        html: state.foods.map(food => catalogCard(food, "STARBERRY")).join("") || `<div class="quote-card">The forest hides secrets...</div>`
+      }
+    ]
   };
 }
 
