@@ -11,7 +11,7 @@
     join: { title: "How to Join StarberrySMP | Java & Bedrock", description: "Java and Bedrock can both join StarberrySMP. Server addresses are coming soon." },
     "getting-started": { title: "Getting Started | StarberrySMP", description: "Spawn at the Starberry Tree and start playing. Java and Bedrock are both welcome." },
     claims: { title: "Homes | StarberrySMP", description: "Homes on StarberrySMP are protected from grief." },
-    commands: { title: "Commands | StarberrySMP", description: "Starlite commands on StarberrySMP: /balance, /pay, /baltop, and /sell." },
+    commands: { title: "Commands | StarberrySMP", description: "Starlite commands on StarberrySMP: /balance, /pay, and /baltop. Crops and dishes go in the produce boxes at spawn." },
     "server-info": { title: "Server Information | StarberrySMP", description: "A small, lightweight Minecraft SMP for Java and Bedrock, with grief protection." },
     cosmetics: { title: "Cosmetics | StarberrySMP", description: hidden },
     farming: { title: "Crops and Farming | StarberrySMP", description: "Riddles for the StarberrySMP garden crops, and how to grow them on farmland. Starberry keeps its own seeds." },
@@ -32,7 +32,7 @@
     starfall: { title: "Starfall | StarberrySMP", description: "At night, stars fall from the sky around spawn on StarberrySMP." },
     "starberry-tree": { title: "Starberry Tree | StarberrySMP", description: "The Starberry Tree stands at spawn and grows when players leave offerings at its altar." },
     quests: { title: "Quests | StarberrySMP", description: "Quests on StarberrySMP ask you to follow their steps in the world. A quest can pay Starlite." },
-    starlite: { title: "Starlite | StarberrySMP", description: "Starlite is the StarberrySMP currency. Check it with /balance, pay a player with /pay, see the richest with /baltop, and sell crops and dishes with /sell." }
+    starlite: { title: "Starlite | StarberrySMP", description: "Starlite is the StarberrySMP currency. Check it with /balance, pay with /pay, see the richest with /baltop, and sell crops and dishes in the produce boxes at spawn." }
   };
 
   function setMeta(selector, attribute, value) {
