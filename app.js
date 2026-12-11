@@ -227,7 +227,7 @@ function buildFoodPage() {
     sections: [
       {
         title: "The cafe kitchen 🍳",
-        html: `<p>Dishes are prepared at a juicer, a cutting board used with a Starberry Knife, and a cooking pot set on a lit campfire. Hot drinks need a Cup, and the cup is used up. Finished foods from the juicer and the cooking pot can be set out as decoration and are still edible.</p><p>Stars are stored on the item. 1 star is a little weaker and shows no badge, 2 stars is normal, and 3 stars is better. A dish takes the lowest star of its ingredients.</p><a class="button" href="/cooking/">Cooking</a> <a class="button" href="/star-ratings/">Star ratings</a>`
+        html: `<p>Dishes are prepared at a juicer, a cutting board used with a Starberry Knife, and a cooking pot set on a lit campfire. Right-click a station with an empty hand to start cooking. Sneak and right-click with an empty hand to take everything back. The knife loses 1 durability each cut. Hot drinks need a Cup, and the cup is used up. Finished foods from the juicer and the cooking pot can be set out as decoration and are still edible.</p><p>Stars are stored on the item. 1 star is a little weaker and shows no badge, 2 stars is normal, and 3 stars is better. A wild drop can have no star. A dish takes the lowest star of the ingredients that have stars, and a no-star ingredient makes a no-star dish.</p><a class="button" href="/cooking/">Cooking</a> <a class="button" href="/star-ratings/">Star ratings</a>`
       },
       {
         title: "From the kitchen ✨",
