@@ -71,11 +71,11 @@
       },
       {
         "title": "Where are the guides? 📖",
-        "html": "<p>The guides explain crops, cooking, star ratings, the Pet Cage, Starfall, the Starberry Tree, quests, and Starlite.</p><a class='button' href='/wiki/'>Open the guides</a>"
+        "html": "<p>At the Produce Sale Boxes at spawn. The boxes are only there. You cannot craft one, and you cannot place your own. Right-click a box and put in crops or kitchen food. The box refuses anything it does not buy. They sell at sunrise, and a hologram above the box counts down to that sale. Under the countdown, you see what your own items are worth. Each player sees their own total. No star and 1 star sell for 1×. 2 stars sell for 2×. 3 stars sell for 4×.</p><a class='button' href='/starlite/'>Starlite</a>"
       },
       {
         "title": "How do I sell crops? 📦",
-        "html": "<p>At the Produce Sale Boxes at spawn. Right-click a box and put in crops or kitchen food. The box refuses anything it does not buy. They sell at sunrise, and a hologram above the box counts down to that sale.</p><a class='button' href='/starlite/'>Starlite</a>"
+        "html": "<p>1 star is a little weaker than normal and shows no badge. 2 stars is normal. 3 stars is better. A wild plant drop can have no star, shown as ☆☆☆, and its quality line says Quality: No star. A dish takes the lowest star of the ingredients that have stars, and a no-star ingredient makes a no-star dish. Regular eggs, brown eggs, and blue eggs carry stars. Sugar and milk buckets do not.</p><a class='button' href='/star-ratings/'>Star ratings</a>"
       },
       {
         "title": "What do the stars mean? ⭐",
@@ -127,7 +127,7 @@
     "sections": [
       {
         "title": "Starlite 🪙",
-        "html": "<p><span class='code-line'>/balance</span>, <span class='code-line'>/pay</span>, and <span class='code-line'>/baltop</span> belong to Starlite, the forest's currency. Crops and kitchen food are sold at the Produce Sale Boxes at spawn.</p><a class='button' href='/starlite/'>Starlite</a>"
+        "html": "<p><span class='code-line'>/balance</span>, <span class='code-line'>/pay</span>, and <span class='code-line'>/baltop</span> belong to Starlite, the forest's currency. Crops and kitchen food are sold at the Produce Sale Boxes at spawn. The boxes are only there. You cannot craft one, and you cannot place your own.</p><a class='button' href='/starlite/'>Starlite</a>"
       },
       {
         "title": "Quests 🧭",
@@ -135,7 +135,23 @@
       },
       {
         "title": "Cooking 🍳",
-        "html": "<p>Hold an item and use <span class='code-line'>/cooking</span> to see its stars. The same command can list kitchen recipes.</p><a class='button' href='/cooking/'>Cooking</a> <a class='button' href='/star-ratings/'>Star ratings</a>"
+        "html": "<p>Hold an item and use <span class='code-line'>/cooking</span> to see its stars, its Sale Box price, and its Tree points. The same command can list kitchen recipes.</p><a class='button' href='/cooking/'>Cooking</a> <a class='button' href='/star-ratings/'>Star ratings</a>"
+      },
+      {
+        "title": "Starberry Tree 🌳",
+        "html": "<p>These words are for the Starberry Tree at spawn. Offerings still go to the altar.</p><div class='command-grid'><div class='command-card'><span class='command-code'>/tree</span><span class='command-description'>See how the Starberry Tree is growing.</span></div><div class='command-card'><span class='command-code'>/tree offer</span><span class='command-description'>Offer what you are holding, or everything the tree will take.</span></div><div class='command-card'><span class='command-code'>/tree top</span><span class='command-description'>See who has offered the most.</span></div><div class='command-card'><span class='command-code'>/tree bossbar</span><span class='command-description'>Show or hide the tree's boss bar.</span></div></div><a class='button' href='/starberry-tree/'>Starberry Tree</a>"
+      },
+      {
+        "title": "Around the forest 🌲",
+        "html": "<div class='command-grid'><div class='command-card'><span class='command-code'>/home</span><span class='command-description'>Go to your home.</span></div><div class='command-card'><span class='command-code'>/spawn</span><span class='command-description'>Go to spawn.</span></div><div class='command-card'><span class='command-code'>/tpa</span><span class='command-description'>Ask to teleport to another player. They accept the request.</span></div><div class='command-card'><span class='command-code'>/back</span><span class='command-description'>Return to where you last teleported from.</span></div></div>"
+      },
+      {
+        "title": "Chat 💬",
+        "html": "<div class='command-grid'><div class='command-card'><span class='command-code'>/msg</span><span class='command-description'>Send a private message.</span></div><div class='command-card'><span class='command-code'>/nick</span><span class='command-description'>Choose a nickname.</span></div></div>"
+      },
+      {
+        "title": "PvP ⚔️",
+        "html": "<p><span class='code-line'>/pvp</span> turns PvP on or off for you. You can only fight if you both have it on.</p><a class='button' href='/rules/'>Server rules</a>"
       }
     ]
   },
@@ -171,7 +187,7 @@
     "sections": [
       {
         "title": "Growing a crop 🌱",
-        "html": "<p>Plant the crop on farmland. It grows through four stages, and bone meal can help it along. Breaking it before it is ripe gives the planted crop back. Harvesting a ripe crop gives you that crop again, so once you find one you can keep farming it. A ripe harvest can also come with a star rating.</p><a class='button' href='/star-ratings/'>Star ratings</a>"
+        "html": "<p>Plant the crop on farmland. It grows through four stages, and bone meal can help it along. Breaking it before it is ripe gives the planted crop back. Harvesting a ripe crop gives you that crop again, so once you find one you can keep farming it. Each item from a ripe custom crop rolls its own stars, and items with the same star level stack back together.</p><a class='button' href='/star-ratings/'>Star ratings</a>"
       },
       {
         "title": "Starberry seeds 🍓",
@@ -327,7 +343,7 @@
     "sections": [
       {
         "title": "Start here 🌿",
-        "html": "<div class='feature-grid'><div class='feature'><strong>🌾 Crops and farming</strong><span>A riddle for each crop, and how a field grows through four stages once you have one.</span><a class='button' href='/farming/'>Read the guide</a></div><div class='feature'><strong>🍳 Cooking</strong><span>The juicer, the cutting board, the cooking pot, and cups for hot drinks.</span><a class='button' href='/cooking/'>Read the guide</a></div><div class='feature'><strong>⭐ Star ratings</strong><span>1 star is a little weaker and shows no badge. 2 stars is normal. 3 stars is better.</span><a class='button' href='/star-ratings/'>Read the guide</a></div><div class='feature'><strong>🐾 Pet Cage</strong><span>Carry your own tamed pet, and let it out somewhere else.</span><a class='button' href='/pet-cage/'>Read the guide</a></div><div class='feature'><strong>✨ Starfall</strong><span>Stars fall at night around spawn.</span><a class='button' href='/starfall/'>Read the guide</a></div><div class='feature'><strong>🌳 Starberry Tree</strong><span>A shared tree at spawn that grows with offerings.</span><a class='button' href='/starberry-tree/'>Read the guide</a></div><div class='feature'><strong>🧭 Quests</strong><span>Quest lines, and a goal the whole server shares.</span><a class='button' href='/quests/'>Read the guide</a></div><div class='feature'><strong>🪙 Starlite</strong><span>The forest's currency. Check it, pay with it, and earn it at the Produce Sale Boxes.</span><a class='button' href='/starlite/'>Read the guide</a></div></div>"
+        "html": "<div class='feature-grid'><div class='feature'><strong>🌾 Crops and farming</strong><span>A riddle for each crop, and how a field grows through four stages once you have one.</span><a class='button' href='/farming/'>Read the guide</a></div><div class='feature'><strong>🍳 Cooking</strong><span>The juicer, the cutting board, the cooking pot, and cups for hot drinks.</span><a class='button' href='/cooking/'>Read the guide</a></div><div class='feature'><strong>⭐ Star ratings</strong><span>1 star is a little weaker and shows no badge. 2 stars is normal. 3 stars is better. A wild drop can have no star.</span><a class='button' href='/star-ratings/'>Read the guide</a></div><div class='feature'><strong>🐾 Pet Cage</strong><span>Carry your own tamed pet, and let it out somewhere else.</span><a class='button' href='/pet-cage/'>Read the guide</a></div><div class='feature'><strong>✨ Starfall</strong><span>Stars fall at night around spawn.</span><a class='button' href='/starfall/'>Read the guide</a></div><div class='feature'><strong>🌳 Starberry Tree</strong><span>A shared tree at spawn that grows with offerings.</span><a class='button' href='/starberry-tree/'>Read the guide</a></div><div class='feature'><strong>🧭 Quests</strong><span>Quest lines, and a goal the whole server shares.</span><a class='button' href='/quests/'>Read the guide</a></div><div class='feature'><strong>🪙 Starlite</strong><span>The forest's currency. The Produce Sale Boxes are at spawn only. You cannot craft or place your own.</span><a class='button' href='/starlite/'>Read the guide</a></div></div>"
       }
     ]
   },
@@ -339,11 +355,11 @@
     "sections": [
       {
         "title": "The stations 🥣",
-        "html": "<div class='feature-grid'><div class='feature'><strong>🧃 Juicer</strong><span>Add fruit and a glass bottle, then let it press a drink.</span></div><div class='feature'><strong>🔪 Cutting board</strong><span>Set an ingredient on the board and chop it with a Starberry Knife. Take the pieces with an empty hand.</span></div><div class='feature'><strong>🍲 Cooking pot</strong><span>Set it on a lit campfire, or a lit soul campfire, and cook with the heat underneath.</span></div></div><p>Sneak while you add ingredients to put in as many as the recipe needs. You can see the ingredients sitting on the station. Cooking keeps going after you walk away. If you break a station, what was inside drops.</p><p>A station has to be somewhere you are allowed to build.</p>"
+        "html": "<div class='feature-grid'><div class='feature'><strong>🧃 Juicer</strong><span>Add fruit and a glass bottle, then let it press a drink.</span></div><div class='feature'><strong>🔪 Cutting board</strong><span>Set an ingredient on the board and chop it with a Starberry Knife. The knife loses 1 durability each cut.</span></div><div class='feature'><strong>🍲 Cooking pot</strong><span>Set it on a lit campfire, or a lit soul campfire, and cook with the heat underneath.</span></div></div><p>Right-click a station with an empty hand to start cooking. Sneak and right-click with an empty hand to take everything back. Sneak while you add ingredients to put in as many as the recipe needs. You can see the ingredients sitting on the station. Cooking keeps going after you walk away. If you break a station, what was inside drops.</p><p>A station has to be somewhere you are allowed to build.</p>"
       },
       {
         "title": "Preparing a dish ✨",
-        "html": "<p>Garden crops can be used, and so can vanilla foods. Rice is for cooking, not for eating raw. Most pairings are left for you to discover at the station.</p><p>A finished dish takes the lowest star among the ingredients that have stars.</p><a class='button' href='/star-ratings/'>Star ratings</a> <a class='button' href='/farming/'>Crops and farming</a>"
+        "html": "<p>Garden crops can be used, and so can vanilla foods. Rice is for cooking, not for eating raw. Most pairings are left for you to discover at the station.</p><p>A finished dish takes the lowest star among the ingredients that have stars. A no-star ingredient makes a no-star dish.</p><p>Hold an item and use <span class='code-line'>/cooking</span> to see its stars, its Sale Box price, and its Tree points.</p><a class='button' href='/star-ratings/'>Star ratings</a> <a class='button' href='/farming/'>Crops and farming</a>"
       },
       {
         "title": "The Cooking Pot 🍲",
@@ -375,23 +391,27 @@
     "sections": [
       {
         "title": "The three stars ⭐",
-        "html": "<ul class='clean-list'><li><strong>1 star</strong> is a little weaker than normal. The stars are gray, and the icon shows no badge.</li><li><strong>2 stars</strong> is the normal baseline. The stars are gold, and the icon shows a gold badge.</li><li><strong>3 stars</strong> is better. The stars are pink, and the icon shows a pink badge.</li></ul><p>The stars show in the item's name, and in a quality line. An item with no stars on it counts as 1 star.</p>"
+        "html": "<ul class='clean-list'><li><strong>1 star</strong> is a little weaker than normal. The stars are gray, and the icon shows no badge.</li><li><strong>2 stars</strong> is the normal baseline. The stars are gold, and the icon shows a gold badge.</li><li><strong>3 stars</strong> is better. The stars are pink, and the icon shows a pink badge.</li></ul><p>The stars show in the item's name, and in a quality line.</p>"
+      },
+      {
+        "title": "No star ☆",
+        "html": "<p>Wild plant drops can come out with no star. The name shows ☆☆☆, and the quality line says Quality: No star.</p><p>A no-star item still has star data. Those empty stars are the rating. Sugar, a milk bucket, a cup, a bowl, and a glass bottle have no star data at all. They have no quality line, and they do not pull a dish down.</p><p>A recipe that uses a no-star ingredient comes out no-star. A no-star item sells for 1×, and it gives 1× Tree points, the same as 1 star.</p>"
       },
       {
         "title": "What the stars change ✨",
-        "html": "<p>Stars change the saturation, and how long an effect lasts. The hunger a food restores stays the same. A higher star is worth more Starlite when a Produce Sale Box sells it, and it is worth more as an offering to the Starberry Tree.</p><p>A starred item cannot be renamed at an anvil. The name is where the stars sit.</p><a class='button' href='/starlite/'>Starlite</a> <a class='button' href='/starberry-tree/'>Starberry Tree</a>"
+        "html": "<p>Stars change the saturation, and how long an effect lasts. The hunger a food restores stays the same. In a Produce Sale Box, no star and 1 star sell for 1×, 2 stars sell for 2×, and 3 stars sell for 4×. A no-star item gives 1× Tree points, the same as 1 star.</p><p>A starred item cannot be renamed at an anvil. The name is where the stars sit.</p><a class='button' href='/starlite/'>Starlite</a> <a class='button' href='/starberry-tree/'>Starberry Tree</a>"
       },
       {
         "title": "How a dish gets its stars 🍳",
-        "html": "<p>A dish takes the lowest star among the ingredients that have stars. Sugar, milk, eggs, and containers do not carry stars, and they do not pull the dish down. A cup, a bowl, and a glass bottle are containers.</p><p>Vanilla smelting carries the stars along, in a furnace, a smoker, or a campfire. The crafting table does too. Roasted coffee beans keep the stars of the coffee bean.</p><a class='button' href='/cooking/'>Cooking</a>"
+        "html": "<p>A dish takes the lowest star among the ingredients that have stars. A no-star ingredient makes the dish come out no-star.</p><p>Regular eggs, brown eggs, and blue eggs carry stars. Sugar and milk buckets do not, and they do not pull the dish down. A cup, a bowl, and a glass bottle are containers, and they do not carry stars either.</p><p>Vanilla smelting carries the stars along, in a furnace, a smoker, or a campfire. The crafting table does too. Roasted coffee beans keep the stars of the coffee bean.</p><a class='button' href='/cooking/'>Cooking</a>"
       },
       {
         "title": "Where stars come from 🌾",
-        "html": "<p>Stars are chosen when an item is made, not when you pick it up later.</p><ul class='clean-list'><li>A ripe garden crop you harvest.</li><li>Fully grown vanilla crops you harvest: wheat, carrots, potatoes, beetroot, nether wart, sweet berries, glow berries, and melon slices. Berries get their stars when you pick them.</li><li>Food dropped by a mob you defeat.</li><li>Food you catch with a fishing rod.</li><li>Food in chests the world generates.</li><li>Food a villager sells, from the moment that villager learns the trade.</li></ul><p>Wheat, nether wart, cocoa beans, and roasted coffee beans can carry stars too, and so can every kitchen result. Stars on a crop are rolled when you harvest it. Water, pistons, and explosions do not roll stars.</p><a class='button' href='/farming/'>Crops and farming</a>"
+        "html": "<p>Stars are chosen when an item is made, not when you pick it up later.</p><ul class='clean-list'><li>A ripe garden crop you harvest.</li><li>Fully grown vanilla crops you harvest: wheat, carrots, potatoes, beetroot, nether wart, sweet berries, glow berries, and melon slices. Berries get their stars when you pick them.</li><li>Food dropped by a mob you defeat.</li><li>Eggs from chickens, and eggs in chest loot. Regular eggs, brown eggs, and blue eggs carry stars.</li><li>Food you catch with a fishing rod.</li><li>Food in chests the world generates.</li><li>Food a villager sells, from the moment that villager learns the trade.</li></ul><p>Wheat, nether wart, cocoa beans, and roasted coffee beans can carry stars too, and so can every kitchen result. Each item you harvest from a ripe custom crop rolls its own stars. Items with the same star level stack back together. Water, pistons, and explosions do not roll stars.</p><a class='button' href='/farming/'>Crops and farming</a>"
       },
       {
         "title": "Foods with no stars 🚫",
-        "html": "<p>These foods do not carry stars:</p><ul class='clean-list'><li>Rotten flesh</li><li>Spider eye</li><li>Poisonous potato</li><li>Pufferfish</li><li>Honey bottle</li></ul><div class='quote-card'>A honey bottle can still go in a recipe. It just never brings a star of its own.</div>"
+        "html": "<p>These foods have no star data at all. They are not no-star items:</p><ul class='clean-list'><li>Rotten flesh</li><li>Spider eye</li><li>Poisonous potato</li><li>Pufferfish</li><li>Honey bottle</li></ul><div class='quote-card'>A honey bottle can still go in a recipe. It just never brings a star of its own.</div>"
       }
     ]
   },
@@ -491,7 +511,7 @@
       },
       {
         "title": "Produce Sale Boxes 📦",
-        "html": "<p>Produce Sale Boxes stand at spawn. Right-click a box to open it. You see only your own box, and only your own items. A hologram above the box reads Produce Sale Box and counts down to the next sale.</p><p>Put in garden crops, everyday farm crops, and food from the kitchen, including roasted coffee beans. The box refuses anything it does not buy. Starberries are for eating and for the Starberry Tree.</p><p>At sunrise, everything in the box is sold for Starlite. You are paid even if you are offline. Sleeping through the night counts as the day ending too.</p><p>A higher star rating is worth more when the box is sold.</p><a class='button' href='/farming/'>Crops and farming</a> <a class='button' href='/cooking/'>Cooking</a> <a class='button' href='/star-ratings/'>Star ratings</a>"
+        "html": "<p>The Produce Sale Boxes are at spawn only. You cannot craft one, and you cannot place your own.</p><p>Right-click a box to open it. You see only your own box, and only your own items. A hologram above the box reads Produce Sale Box and counts down to the next sale. Under the countdown, you see what your own items in the box are worth. Each player sees their own total.</p><p>Put in garden crops, everyday farm crops, and food from the kitchen, including roasted coffee beans. The box refuses anything it does not buy. Starberries are for eating and for the Starberry Tree.</p><p>At sunrise, everything in the box is sold for Starlite. You are paid even if you are offline. Sleeping through the night counts as the day ending too.</p><p>No star and 1 star sell for 1×. 2 stars sell for 2×. 3 stars sell for 4×.</p><a class='button' href='/farming/'>Crops and farming</a> <a class='button' href='/cooking/'>Cooking</a> <a class='button' href='/star-ratings/'>Star ratings</a>"
       }
     ]
   },
@@ -499,11 +519,19 @@
     "category": "THE FOREST",
     "title": "📢 Changelog",
     "eyebrow": "THE FOREST",
-    "intro": "Nothing to announce yet.",
+    "intro": "From StarberryCore 0.8.0 through 0.9.3.",
     "sections": [
       {
-        "title": "Still growing 🌱",
-        "html": "<div class='quote-card'>The forest is still growing.</div>"
+        "title": "Star ratings ⭐",
+        "html": "<ul class='clean-list'><li>Regular eggs, brown eggs, and blue eggs carry stars, from chickens and from chest loot.</li><li>Wild plant drops can come out with no star. The name shows ☆☆☆, and the quality line says Quality: No star. A recipe that uses a no-star ingredient comes out no-star. No-star items sell for 1× and give 1× Tree points, the same as 1 star.</li><li>Each item from a ripe custom crop rolls its own stars. Items with the same star level stack back together.</li></ul><a class='button' href='/star-ratings/'>Star ratings</a>"
+      },
+      {
+        "title": "The kitchen 🍳",
+        "html": "<ul class='clean-list'><li>Right-click a cooking station with an empty hand to start cooking. Sneak and right-click with an empty hand to take everything back.</li><li>The Starberry Knife loses 1 durability each cut.</li><li><span class='code-line'>/cooking</span> shows the stars, Sale Box price, and Tree points of the item you are holding.</li></ul><a class='button' href='/cooking/'>Cooking</a>"
+      },
+      {
+        "title": "Produce Sale Boxes 📦",
+        "html": "<ul class='clean-list'><li>The Produce Sale Boxes are at spawn only. You cannot craft one, and you cannot place your own.</li><li>Under the countdown, you see what your own items in the box are worth. Each player sees their own total.</li><li>No star and 1 star sell for 1×. 2 stars sell for 2×. 3 stars sell for 4×.</li></ul><a class='button' href='/starlite/'>Starlite</a>"
       }
     ]
   }
